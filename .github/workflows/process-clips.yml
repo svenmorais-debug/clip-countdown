@@ -31,8 +31,10 @@ jobs:
 
       - name: Install tools
         run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -hide_banner -version | head -1
           pip install -r requirements.txt
-          ffmpeg -version | head -1
 
       - name: Write clip list
         env:
