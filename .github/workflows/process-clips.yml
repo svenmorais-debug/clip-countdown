@@ -1,0 +1,64 @@
+name: Process clips
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_tag:
+        description: "Folder name for this run, e.g. joebart-2026-12-07"
+        required: true
+      clips_json:
+        description: "JSON array of clips from the n8n Get Clips workflow"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: process-clips
+  cancel-in-progress: false
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install tools
+        run: |
+          pip install -r requirements.txt
+          ffmpeg -version | head -1
+
+      - name: Write clip list
+        env:
+          CLIPS_JSON: ${{ inputs.clips_json }}
+        run: printf '%s' "$CLIPS_JSON" > clips.json
+
+      - name: Download and transcribe
+        run: python scripts/fetch_and_transcribe.py clips.json
+
+      - name: Save transcripts to repo
+        env:
+          RUN_TAG: ${{ inputs.run_tag }}
+        run: |
+          case "$RUN_TAG" in *[!A-Za-z0-9._-]*|"") echo "bad run_tag"; exit 1;; esac
+          mkdir -p "runs/$RUN_TAG"
+          cp out/transcripts.json "runs/$RUN_TAG/transcripts.json"
+          git config user.name "clip-countdown-bot"
+          git config user.email "clip-countdown-bot@users.noreply.github.com"
+          git add "runs/$RUN_TAG/transcripts.json"
+          git commit -m "transcripts: $RUN_TAG"
+          git pull --rebase
+          git push
+
+      - name: Keep clip videos for the render step
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-${{ inputs.run_tag }}
+          path: out/clips/
+          retention-days: 7
