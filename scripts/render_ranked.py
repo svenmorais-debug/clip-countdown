@@ -165,7 +165,7 @@ def overlay(revealed, caption, path):
     # Caption
     if caption:
         lines = wrap_caption(caption, 62)
-        cy = 1290 - (len(lines) - 1) * 76
+        cy = int(plan.get("captionY", 1120)) - (len(lines) - 1) * 76
         for line in lines:
             draw_segments(img, [(line, "white")], cy, 62, stroke=7)
             cy += 76
