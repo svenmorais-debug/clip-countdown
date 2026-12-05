@@ -8,7 +8,12 @@ on:
         required: true
       clips_json:
         description: "JSON array of clips from the n8n Get Clips workflow"
-        required: true
+        required: false
+        default: ""
+      clips_path:
+        description: "Or: path in the repo to a clips JSON file"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -20,7 +25,7 @@ concurrency:
 jobs:
   transcribe:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -39,7 +44,9 @@ jobs:
       - name: Write clip list
         env:
           CLIPS_JSON: ${{ inputs.clips_json }}
-        run: printf '%s' "$CLIPS_JSON" > clips.json
+          CLIPS_PATH: ${{ inputs.clips_path }}
+        run: |
+          if [ -n "$CLIPS_PATH" ]; then cp "$CLIPS_PATH" clips.json; else printf '%s' "$CLIPS_JSON" > clips.json; fi
 
       - name: Download and transcribe
         run: python scripts/fetch_and_transcribe.py clips.json
