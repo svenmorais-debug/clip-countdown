@@ -752,12 +752,7 @@
      "word": "Oh"
     }
    ],
-   "facecam": {
-    "x": 0,
-    "y": 0.15,
-    "w": 0.19,
-    "h": 0.29
-   },
+   "facecam": null,
    "subscribe": true
   },
   {

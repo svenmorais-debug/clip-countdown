@@ -13,11 +13,11 @@
   ],
   [
    [
-    "MOST RANDOM ",
+    "RANDOM ",
     "red"
    ],
    [
-    "STREAMER MOMENTS",
+    "MOMENTS",
     "blue"
    ]
   ]
@@ -1134,57 +1134,402 @@
   },
   {
    "rank": 2,
-   "label": "legendary play 🥜",
-   "note": "Peanut could not believe it",
-   "streamer": "theburntpeanut",
-   "clipUrl": "https://www.twitch.tv/theburntpeanut/clip/CalmSpunkyPieWOOP-SxHJnCFMFajuYoWa",
-   "start": 9.5,
-   "end": 30.0,
+   "label": "no mooda allowed 🚫",
+   "note": "Jason does NOT trust him",
+   "streamer": "jasontheween",
+   "clipUrl": "https://www.twitch.tv/jasontheween/clip/StrongEmpathicMeatloafResidentSleeper-mUK83MC24FLZXzAx",
+   "start": 1.0,
+   "end": 19.6,
    "words": [
     {
-     "start": 9.75,
-     "end": 10.99,
-     "word": "Oh"
+     "start": 1.04,
+     "end": 1.56,
+     "word": "What"
     },
     {
-     "start": 25.14,
-     "end": 25.4,
+     "start": 1.56,
+     "end": 1.72,
+     "word": "about"
+    },
+    {
+     "start": 1.72,
+     "end": 2.14,
+     "word": "Mooda?"
+    },
+    {
+     "start": 2.68,
+     "end": 2.8,
+     "word": "So"
+    },
+    {
+     "start": 2.8,
+     "end": 3.7,
+     "word": "obviously"
+    },
+    {
+     "start": 3.7,
+     "end": 4.88,
+     "word": "I"
+    },
+    {
+     "start": 4.88,
+     "end": 5.0,
+     "word": "was"
+    },
+    {
+     "start": 5.0,
+     "end": 5.24,
+     "word": "thinking"
+    },
+    {
+     "start": 5.24,
+     "end": 5.44,
+     "word": "about"
+    },
+    {
+     "start": 5.44,
+     "end": 5.7,
+     "word": "getting"
+    },
+    {
+     "start": 5.7,
+     "end": 6.18,
+     "word": "Mooda"
+    },
+    {
+     "start": 6.18,
+     "end": 6.72,
+     "word": "in"
+    },
+    {
+     "start": 6.72,
+     "end": 6.84,
+     "word": "the"
+    },
+    {
+     "start": 6.84,
+     "end": 7.08,
+     "word": "tournament"
+    },
+    {
+     "start": 7.08,
+     "end": 7.34,
+     "word": "and"
+    },
+    {
+     "start": 7.34,
+     "end": 7.42,
+     "word": "being"
+    },
+    {
+     "start": 7.42,
+     "end": 7.6,
+     "word": "one"
+    },
+    {
+     "start": 7.6,
+     "end": 7.66,
+     "word": "of"
+    },
+    {
+     "start": 7.66,
+     "end": 7.78,
+     "word": "the"
+    },
+    {
+     "start": 7.78,
+     "end": 8.18,
+     "word": "captains"
+    },
+    {
+     "start": 8.18,
+     "end": 8.8,
+     "word": "But"
+    },
+    {
+     "start": 8.8,
+     "end": 9.36,
+     "word": "you"
+    },
+    {
+     "start": 9.36,
+     "end": 9.46,
+     "word": "know,"
+    },
+    {
+     "start": 9.62,
+     "end": 9.64,
+     "word": "I"
+    },
+    {
+     "start": 9.64,
+     "end": 9.9,
+     "word": "feel"
+    },
+    {
+     "start": 9.9,
+     "end": 10.2,
+     "word": "like"
+    },
+    {
+     "start": 10.2,
+     "end": 10.86,
+     "word": "he"
+    },
+    {
+     "start": 10.86,
+     "end": 10.98,
+     "word": "would"
+    },
+    {
+     "start": 10.98,
+     "end": 11.18,
+     "word": "just"
+    },
+    {
+     "start": 11.18,
+     "end": 11.58,
+     "word": "cheat"
+    },
+    {
+     "start": 11.58,
+     "end": 12.06,
+     "word": "So"
+    },
+    {
+     "start": 12.06,
+     "end": 13.1,
+     "word": "I"
+    },
+    {
+     "start": 13.1,
+     "end": 13.48,
+     "word": "didn't"
+    },
+    {
+     "start": 13.48,
+     "end": 13.62,
+     "word": "I"
+    },
+    {
+     "start": 13.62,
+     "end": 13.86,
+     "word": "want"
+    },
+    {
+     "start": 13.86,
+     "end": 14.0,
+     "word": "it"
+    },
+    {
+     "start": 14.0,
+     "end": 14.24,
+     "word": "like"
+    },
+    {
+     "start": 14.24,
+     "end": 14.82,
+     "word": "obviously"
+    },
+    {
+     "start": 14.82,
+     "end": 15.34,
      "word": "my"
     },
     {
-     "start": 25.4,
-     "end": 26.1,
-     "word": "God."
+     "start": 15.34,
+     "end": 15.76,
+     "word": "tournaments"
     },
     {
-     "start": 26.1,
-     "end": 26.5,
-     "word": "Oh"
+     "start": 15.76,
+     "end": 16.12,
+     "word": "I"
     },
     {
-     "start": 26.5,
-     "end": 27.0,
-     "word": "my"
+     "start": 16.12,
+     "end": 16.28,
+     "word": "want"
     },
     {
-     "start": 27.0,
-     "end": 28.22,
-     "word": "God."
+     "start": 16.28,
+     "end": 16.4,
+     "word": "to"
     },
     {
-     "start": 28.22,
-     "end": 28.84,
-     "word": "Oh"
+     "start": 16.4,
+     "end": 16.5,
+     "word": "be"
     },
     {
-     "start": 28.84,
-     "end": 29.38,
-     "word": "my"
+     "start": 16.5,
+     "end": 16.78,
+     "word": "as"
     },
     {
-     "start": 29.38,
-     "end": 30.0,
-     "word": "God."
+     "start": 16.78,
+     "end": 17.08,
+     "word": "fair"
+    },
+    {
+     "start": 17.08,
+     "end": 17.42,
+     "word": "as"
+    },
+    {
+     "start": 17.42,
+     "end": 17.92,
+     "word": "possible"
+    },
+    {
+     "start": 17.92,
+     "end": 18.08,
+     "word": "to"
+    },
+    {
+     "start": 18.08,
+     "end": 18.42,
+     "word": "every"
+    },
+    {
+     "start": 18.42,
+     "end": 18.7,
+     "word": "single"
+    },
+    {
+     "start": 18.7,
+     "end": 18.98,
+     "word": "player"
+    },
+    {
+     "start": 18.98,
+     "end": 19.16,
+     "word": "in"
+    },
+    {
+     "start": 19.16,
+     "end": 19.22,
+     "word": "the"
+    },
+    {
+     "start": 19.22,
+     "end": 19.5,
+     "word": "tournament"
+    },
+    {
+     "start": 19.5,
+     "end": 19.92,
+     "word": "You"
+    },
+    {
+     "start": 19.92,
+     "end": 20.02,
+     "word": "know,"
+    },
+    {
+     "start": 20.12,
+     "end": 20.12,
+     "word": "I"
+    },
+    {
+     "start": 20.12,
+     "end": 20.22,
+     "word": "mean"
+    },
+    {
+     "start": 20.22,
+     "end": 20.68,
+     "word": "so"
+    },
+    {
+     "start": 20.68,
+     "end": 21.04,
+     "word": "if"
+    },
+    {
+     "start": 21.04,
+     "end": 21.22,
+     "word": "he"
+    },
+    {
+     "start": 21.22,
+     "end": 21.4,
+     "word": "was"
+    },
+    {
+     "start": 21.4,
+     "end": 21.54,
+     "word": "a"
+    },
+    {
+     "start": 21.54,
+     "end": 21.9,
+     "word": "captain"
+    },
+    {
+     "start": 21.9,
+     "end": 23.72,
+     "word": "brah"
+    },
+    {
+     "start": 23.72,
+     "end": 23.78,
+     "word": "and"
+    },
+    {
+     "start": 23.78,
+     "end": 23.96,
+     "word": "he"
+    },
+    {
+     "start": 23.96,
+     "end": 24.28,
+     "word": "won"
+    },
+    {
+     "start": 24.28,
+     "end": 25.26,
+     "word": "and"
+    },
+    {
+     "start": 25.26,
+     "end": 25.44,
+     "word": "he"
+    },
+    {
+     "start": 25.44,
+     "end": 25.64,
+     "word": "had"
+    },
+    {
+     "start": 25.64,
+     "end": 25.78,
+     "word": "a"
+    },
+    {
+     "start": 25.78,
+     "end": 25.96,
+     "word": "clip"
+    },
+    {
+     "start": 25.96,
+     "end": 26.14,
+     "word": "of"
+    },
+    {
+     "start": 26.14,
+     "end": 26.48,
+     "word": "himself"
+    },
+    {
+     "start": 26.48,
+     "end": 26.96,
+     "word": "cheating"
+    },
+    {
+     "start": 26.96,
+     "end": 27.52,
+     "word": "again"
     }
    ],
    "facecam": null
@@ -2034,8 +2379,9 @@
      "word": "bro"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "cropBottom": 0
   }
  ],
- "cropBottom": 0.0
+ "cropBottom": 0.12
 }
