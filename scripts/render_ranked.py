@@ -155,17 +155,17 @@ def overlay(revealed, caption, path):
         draw_segments(img, [(plan["subtitle"], "yellow")], y - 2, 34, stroke=5)
     # Ranked list
     d = ImageDraw.Draw(img)
-    num_f, lab_f = font(104), font(46, "ExtraBold")
+    num_f, lab_f = font(96), font(44, "ExtraBold")
     for r in range(1, 6):
-        ny = 520 + (r - 1) * 140
+        ny = 440 + (r - 1) * 122
         col = COLORS[RANK_COLORS[r]]
         d.text((48, ny), f"{r}.", font=num_f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
         if r in revealed:
-            d.text((175, ny + 38), revealed[r], font=lab_f, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
+            d.text((165, ny + 34), revealed[r], font=lab_f, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
     # Caption
     if caption:
         lines = wrap_caption(caption, 62)
-        cy = int(plan.get("captionY", 1120)) - (len(lines) - 1) * 76
+        cy = int(plan.get("captionY", 1170)) - (len(lines) - 1) * 76
         for line in lines:
             draw_segments(img, [(line, "white")], cy, 62, stroke=7)
             cy += 76
