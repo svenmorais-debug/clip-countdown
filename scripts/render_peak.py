@@ -112,7 +112,7 @@ def draw_mixed(img, x, y, text, f, fill, stroke, emoji_h):
             pos = m.end()
 
 
-def overlay_png(revealed, path, subscribe=False):
+def overlay_png(revealed, path, subscribe=False, current=None):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, HEAD], fill=(0, 0, 0, 255))
@@ -126,9 +126,18 @@ def overlay_png(revealed, path, subscribe=False):
             d.text((x, y), t, font=f, fill=COLORS.get(c, c), stroke_width=3, stroke_fill=(0, 0, 0))
             x += d.textlength(t, font=f)
         y += 112
+    # Reaction mode: no ranked list, just a name tag for the current clip
+    if plan.get("mode") == "react":
+        if current:
+            tf = mont(54, "Black")
+            tw = d.textlength(current, font=tf) + 60
+            tx, ty = (W - tw) / 2, HEAD + 40
+            d.rounded_rectangle([tx, ty, tx + tw + 20, ty + 92], radius=24, fill=(255, 214, 0, 255), outline=(0, 0, 0), width=5)
+            draw_mixed(img, tx + 30, ty + 14, current, tf, (0, 0, 0), 0, 56)
+        revealed = {}
     # Ranked list
     nf, lf = mont(64), mont(40, "ExtraBold")
-    for r in range(1, 6):
+    for r in (range(1, 6) if plan.get("mode") != "react" else []):
         ny = HEAD + 70 + (r - 1) * 150
         d.text((26, ny), f"{r}.", font=nf, fill=COLORS[NUM_COLORS[r]], stroke_width=6, stroke_fill=(0, 0, 0))
         if r in revealed:
@@ -302,7 +311,7 @@ for i, p in enumerate(picks):
     start, length = float(p["start"]), float(p["end"]) - float(p["start"])
     revealed[p["rank"]] = p.get("label", "")
     ov = work / f"ov_{i}.png"
-    overlay_png(dict(revealed), ov, subscribe=p.get("subscribe", False))
+    overlay_png(dict(revealed), ov, subscribe=p.get("subscribe", False), current=p.get("label"))
     caps = work / f"caps_{i}.ass"
     captions(p.get("words", []), start, length, caps)
     note = work / f"note_{i}.png"
