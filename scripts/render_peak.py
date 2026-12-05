@@ -229,9 +229,11 @@ def loudest(clip, start, length, win=1.5):
 def layout_filters(crop_x):
     """Three full-frame layouts built from one input: normal, split, split in black and white."""
     split_h = BODY // 2
+    cb = float(plan.get("cropBottom", 0))       # trim the streamer's own burned-in subtitles
+    trim = f"crop=iw:ih*{1 - cb:.3f}:0:0," if cb else ""
     f = [f"[0:v]split=4[g1][c1][g2][c2]",
          # normal: gameplay full-bleed under the header, small facecam top-right
-         f"[g1]scale=-2:{BODY},crop={W}:{BODY}:(in_w-{W})*{crop_x}:0,setsar=1[gn]",
+         f"[g1]{trim}scale=-2:{BODY},crop={W}:{BODY}:(in_w-{W})*{crop_x}:0,setsar=1[gn]",
          f"color=c=black:s={W}x{H}:r={FPS}[bgn]",
          f"[bgn][gn]overlay=0:{HEAD}:shortest=1[n0]"]
     if cam:
@@ -241,7 +243,7 @@ def layout_filters(crop_x):
               # split: big facecam on top, gameplay bottom
               f"[c2]{crop},scale={W}:-2,crop={W}:{split_h}:0:(in_h-{split_h})*0.35,setsar=1[ct]",
               # drop the streamer's own cam area from the gameplay half
-              f"[g2]crop=iw*{1 - cam['x'] - cam['w']:.3f}:ih:iw*{cam['x'] + cam['w']:.3f}:0,"
+              f"[g2]{trim}crop=iw*{1 - cam['x'] - cam['w']:.3f}:ih:iw*{cam['x'] + cam['w']:.3f}:0,"
               f"scale=-2:{BODY - split_h},crop={W}:{BODY - split_h}:(in_w-{W})*0.45:0,setsar=1[gb]",
               f"color=c=black:s={W}x{H}:r={FPS}[bgs]",
               f"[bgs][ct]overlay=0:{HEAD}:shortest=1[s1]",
