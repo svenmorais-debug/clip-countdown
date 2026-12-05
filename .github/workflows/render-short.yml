@@ -37,7 +37,9 @@ jobs:
           RUN_TAG: ${{ inputs.run_tag }}
         run: |
           case "$RUN_TAG" in *[!A-Za-z0-9._-]*|"") echo "bad run_tag"; exit 1;; esac
-          if grep -q '"style": *"ranked"' "runs/$RUN_TAG/plan.json"; then
+          if grep -q '"style": *"peak"' "runs/$RUN_TAG/plan.json"; then
+            python scripts/render_peak.py "runs/$RUN_TAG/plan.json"
+          elif grep -q '"style": *"ranked"' "runs/$RUN_TAG/plan.json"; then
             python scripts/render_ranked.py "runs/$RUN_TAG/plan.json"
           else
             python scripts/render_short.py "runs/$RUN_TAG/plan.json"
