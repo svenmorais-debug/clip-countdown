@@ -155,8 +155,9 @@ def overlay_png(revealed, path, subscribe=False, current=None):
         bx = (W - bw) // 2
         sd.rounded_rectangle([bx, by, bx + bw, by + bh], radius=22, fill=(230, 20, 30, 255), outline=(255, 255, 255), width=4)
         sf = mont(58, "Black")
-        tw = sd.textlength("SUBSCRIBE", font=sf)
-        sd.text((bx + (bw - tw) / 2 - 30, by + 26), "SUBSCRIBE", font=sf, fill=(255, 255, 255))
+        cta = plan.get("cta", "SUBSCRIBE")
+        tw = sd.textlength(cta, font=sf)
+        sd.text((bx + (bw - tw) / 2 - 30, by + 26), cta, font=sf, fill=(255, 255, 255))
         if EMOJI_FONT:
             bell = emoji_strip("\U0001F514", 64)
             if bell:
