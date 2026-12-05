@@ -1,0 +1,58 @@
+name: Render short
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_tag:
+        description: "Folder under runs/ that holds plan.json, e.g. nick-gta6-top5"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-short
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install yt-dlp edge-tts
+
+      - name: Render
+        env:
+          RUN_TAG: ${{ inputs.run_tag }}
+        run: |
+          case "$RUN_TAG" in *[!A-Za-z0-9._-]*|"") echo "bad run_tag"; exit 1;; esac
+          python scripts/render_short.py "runs/$RUN_TAG/plan.json"
+
+      - name: Save render to repo
+        env:
+          RUN_TAG: ${{ inputs.run_tag }}
+        run: |
+          cp out/short.mp4 "runs/$RUN_TAG/short.mp4"
+          git config user.name "clip-countdown-bot"
+          git config user.email "clip-countdown-bot@users.noreply.github.com"
+          git add "runs/$RUN_TAG/short.mp4"
+          git commit -m "render: $RUN_TAG"
+          git pull --rebase
+          git push
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ inputs.run_tag }}
+          path: out/short.mp4
+          retention-days: 14
