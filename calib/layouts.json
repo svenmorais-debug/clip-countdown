@@ -1,0 +1,82 @@
+{
+  "_note": "Facecam boxes are fractions of the 16:9 source frame (x, y, w, h). null = no separate cam (IRL or avatar). cropBottom trims burned-in stream captions.",
+  "nickeh30": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.2,
+      "w": 0.218,
+      "h": 0.41
+    },
+    "cropBottom": 0.14
+  },
+  "joe_bartolozzi": {
+    "facecam": {
+      "x": 0.75,
+      "y": 0.41,
+      "w": 0.25,
+      "h": 0.26
+    },
+    "cropBottom": 0.1
+  },
+  "caseoh_": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.125,
+      "w": 0.21,
+      "h": 0.27
+    },
+    "cropBottom": 0.0
+  },
+  "marlon": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.29,
+      "h": 0.29
+    },
+    "cropBottom": 0.0
+  },
+  "stableronaldo": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.03,
+      "w": 0.27,
+      "h": 0.25
+    },
+    "cropBottom": 0.0
+  },
+  "silky": {
+    "facecam": {
+      "x": 0.8,
+      "y": 0.0,
+      "w": 0.2,
+      "h": 0.21
+    },
+    "cropBottom": 0.0
+  },
+  "jynxzi": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.6,
+      "w": 0.3,
+      "h": 0.4
+    },
+    "cropBottom": 0.0
+  },
+  "lacy": {
+    "facecam": null,
+    "cropBottom": 0.0
+  },
+  "jasontheween": {
+    "facecam": null,
+    "cropBottom": 0.0
+  },
+  "adapt": {
+    "facecam": null,
+    "cropBottom": 0.0
+  },
+  "theburntpeanut": {
+    "facecam": null,
+    "cropBottom": 0.0
+  }
+}

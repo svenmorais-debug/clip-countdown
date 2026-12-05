@@ -51,7 +51,7 @@ BLOCKLIST = re.compile(r"(n+[i1]+g+|f+a+g+|r+e+t+a+r+d|k+i+k+e|c+h+i+n+k|t+r+a+n
 SWEARS = {"fuck": "f*ck", "fucking": "f*cking", "shit": "sh*t", "bitch": "b*tch", "asshole": "a**hole"}
 
 plan = json.loads(pathlib.Path(sys.argv[1]).read_text())
-cam = plan.get("facecam")
+LAYOUTS = json.loads((ROOT / "calib" / "layouts.json").read_text()) if (ROOT / "calib" / "layouts.json").exists() else {}
 work = pathlib.Path("work")
 work.mkdir(exist_ok=True)
 out = pathlib.Path("out")
@@ -226,10 +226,10 @@ def loudest(clip, start, length, win=1.5):
     return sums.index(max(sums)) * 0.25
 
 
-def layout_filters(crop_x):
+def layout_filters(crop_x, cam, cb):
     """Three full-frame layouts built from one input: normal, split, split in black and white."""
     split_h = BODY // 2
-    cb = float(plan.get("cropBottom", 0))       # trim the streamer's own burned-in subtitles
+    cb = float(cb or 0)       # trim the streamer's own burned-in subtitles
     trim = f"crop=iw:ih*{1 - cb:.3f}:0:0," if cb else ""
     f = [f"[0:v]split=4[g1][c1][g2][c2]",
          # normal: gameplay full-bleed under the header, small facecam top-right
@@ -270,12 +270,15 @@ for i, p in enumerate(picks):
     caps = work / f"caps_{i}.ass"
     captions(p.get("words", []), start, length, caps)
 
+    lay = LAYOUTS.get((p.get("streamer") or plan.get("streamer") or "").lower(), {})
+    cam = p["facecam"] if "facecam" in p else plan["facecam"] if "facecam" in plan else lay.get("facecam")
+    cb = p.get("cropBottom", plan.get("cropBottom", lay.get("cropBottom", 0)))
     beats = []
     for b in p.get("beats", [{"t": "auto", "dur": 2.0, "mode": "split"}] if cam else []):
         t = loudest(clip, start, length) if b["t"] == "auto" else float(b["t"])
         beats.append((max(0.0, t), min(length, t + float(b.get("dur", 2.0))), b.get("mode", "split")))
 
-    fc = layout_filters(float(p.get("cropX", 0.5)))
+    fc = layout_filters(float(p.get("cropX", 0.5)), cam, cb)
     cur = "N"
     if cam:
         for mode, label in (("split", "S"), ("bw", "B")):
