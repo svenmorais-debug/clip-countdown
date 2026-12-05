@@ -1,0 +1,52 @@
+name: Render batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_tags:
+        description: 'JSON array of run folders under runs/, e.g. ["s-2026-12-05-1000","s-2026-12-05-1200"]'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        run_tag: ${{ fromJSON(inputs.run_tags) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+          pip install yt-dlp pillow edge-tts piper-tts
+      - name: Render
+        env:
+          RUN_TAG: ${{ matrix.run_tag }}
+        run: |
+          case "$RUN_TAG" in *[!A-Za-z0-9._-]*|"") echo "bad run_tag"; exit 1;; esac
+          python scripts/render_peak.py "runs/$RUN_TAG/plan.json"
+          cp out/short.mp4 "runs/$RUN_TAG/short.mp4"
+      - name: Save render to repo (retry on push races)
+        env:
+          RUN_TAG: ${{ matrix.run_tag }}
+        run: |
+          git config user.name "clip-countdown-bot"
+          git config user.email "clip-countdown-bot@users.noreply.github.com"
+          git add "runs/$RUN_TAG/short.mp4"
+          git commit -m "render: $RUN_TAG"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase && git push && exit 0
+            sleep $((RANDOM % 15 + 5))
+          done
+          exit 1

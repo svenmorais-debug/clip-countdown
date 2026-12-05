@@ -155,6 +155,37 @@ def overlay_png(revealed, path, subscribe=False):
         sub.save(path.with_name(path.stem + "_sub.png"))
 
 
+def note_png(text, path):
+    """Our own commentary line for a clip: big yellow text near the bottom, shown for the first few seconds."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f = ImageFont.truetype(str(ANTON), 70)
+    words, lines, cur = text.split(), [], ""
+    for w_ in words:
+        test = f"{cur} {w_}".strip()
+        if d.textlength(test, font=f) > W - 140 and cur:
+            lines.append(cur)
+            cur = w_
+        else:
+            cur = test
+    if cur:
+        lines.append(cur)
+    y = H - 330 - (len(lines) - 1) * 82
+    for line in lines:
+        # emoji-aware: measure text without emoji, draw emoji after
+        plain = EMOJI_RE.sub("", line).strip()
+        emo = "".join(EMOJI_RE.findall(line))
+        tw = d.textlength(plain, font=f) + (80 if emo and EMOJI_FONT else 0)
+        x = (W - tw) / 2
+        d.text((x, y), plain, font=f, fill=(255, 215, 0), stroke_width=7, stroke_fill=(0, 0, 0))
+        if emo and EMOJI_FONT:
+            e = emoji_strip(emo, 66)
+            if e:
+                img.paste(e, (int(x + d.textlength(plain, font=f) + 14), int(y + 6)), e)
+        y += 82
+    img.save(path)
+
+
 def ass_time(t):
     t = max(0.0, t)
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
@@ -269,6 +300,9 @@ for i, p in enumerate(picks):
     overlay_png(dict(revealed), ov, subscribe=p.get("subscribe", False))
     caps = work / f"caps_{i}.ass"
     captions(p.get("words", []), start, length, caps)
+    note = work / f"note_{i}.png"
+    if p.get("note"):
+        note_png(p["note"], note)
 
     lay = LAYOUTS.get((p.get("streamer") or plan.get("streamer") or "").lower(), {})
     cam = p["facecam"] if "facecam" in p else plan["facecam"] if "facecam" in plan else lay.get("facecam")
@@ -293,6 +327,9 @@ for i, p in enumerate(picks):
     if p.get("subscribe"):
         fc.append(f"[o1][2:v]overlay=0:0:enable='between(t,{min(2.0, length / 3):.2f},{min(length, 5.0):.2f})'[o2]")
         last = "o2"
+    if p.get("note"):
+        fc.append(f"[{last}][{{NOTE_IDX}}:v]overlay=0:0:enable='between(t,0.25,{min(length, 3.8):.2f})'[o3]")
+        last = "o3"
     fc.append(f"[{last}]drawbox=x=0:y=0:w=iw:h=ih:color=white@0.55:t=fill:enable='lt(t,0.09)',"
               f"subtitles={caps}:fontsdir={FONTS}[v]")
 
@@ -301,6 +338,10 @@ for i, p in enumerate(picks):
     inputs = ["-ss", str(start), "-t", f"{length:.2f}", "-i", str(clip), "-loop", "1", "-i", str(ov)]
     if p.get("subscribe"):
         inputs += ["-loop", "1", "-i", str(sub_png)]
+    if p.get("note"):
+        note_idx = len([x for x in inputs if x == "-i"])
+        inputs += ["-loop", "1", "-i", str(note)]
+        fc = [x.replace("{NOTE_IDX}", str(note_idx)) for x in fc]
     sfx_idx = len([x for x in inputs if x == "-i"])
     inputs += ["-i", str(whoosh)] + sum([["-i", str(boom)] for _ in beats], [])
     mix = [f"[0:a]volume=1.0[a0]", f"[{sfx_idx}:a]volume=0.55[w]"]
