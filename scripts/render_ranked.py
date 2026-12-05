@@ -165,7 +165,7 @@ def overlay(revealed, caption, path):
     # Caption
     if caption:
         lines = wrap_caption(caption, 62)
-        cy = int(plan.get("captionY", 1170)) - (len(lines) - 1) * 76
+        cy = int(plan.get("captionY", 1130 if plan.get("facecam") else 1170)) - (len(lines) - 1) * 76
         for line in lines:
             draw_segments(img, [(line, "white")], cy, 62, stroke=7)
             cy += 76
@@ -189,12 +189,29 @@ for i, p in enumerate(picks):
 
     crop_x = float(p.get("cropX", 0.5))
     length = p["end"] - p["start"]
-    fc = (
-        f"color=c=black:s={W}x{H}:r={FPS}[bg];"
-        f"[0:v]scale=-2:{CLIP_H},crop={W}:{CLIP_H}:(in_w-{W})*{crop_x}:0,setsar=1[clip];"
-        f"[bg][clip]overlay=0:{CLIP_Y}:shortest=1[base];"
-        f"[base][1:v]overlay=0:0[v]"
-    )
+    cam = p.get("facecam", plan.get("facecam"))
+    if cam:
+        # Gameplay box gets shorter; streamer's facecam sits centred underneath with a white border.
+        clip_h = int(plan.get("clipHeightWithCam", 1000))
+        cam_y = CLIP_Y + clip_h + 14
+        cam_h = H - cam_y - 26
+        fc = (
+            f"color=c=black:s={W}x{H}:r={FPS}[bg];"
+            f"[0:v]split[g][c];"
+            f"[g]scale=-2:{clip_h},crop={W}:{clip_h}:(in_w-{W})*{crop_x}:0,setsar=1[clip];"
+            f"[c]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=-2:{cam_h - 12},"
+            f"pad=iw+12:ih+12:6:6:color=white,setsar=1[cam];"
+            f"[bg][clip]overlay=0:{CLIP_Y}:shortest=1[b1];"
+            f"[b1][cam]overlay=(W-w)/2:{cam_y}[b2];"
+            f"[b2][1:v]overlay=0:0[v]"
+        )
+    else:
+        fc = (
+            f"color=c=black:s={W}x{H}:r={FPS}[bg];"
+            f"[0:v]scale=-2:{CLIP_H},crop={W}:{CLIP_H}:(in_w-{W})*{crop_x}:0,setsar=1[clip];"
+            f"[bg][clip]overlay=0:{CLIP_Y}:shortest=1[base];"
+            f"[base][1:v]overlay=0:0[v]"
+        )
     seg = work / f"seg_{i:02d}.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-ss", str(p["start"]), "-t", f"{length:.2f}", "-i", str(clip),
          "-loop", "1", "-i", str(ov), "-filter_complex", fc, "-map", "[v]", "-map", "0:a?",
