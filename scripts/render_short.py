@@ -156,14 +156,16 @@ def card(idx, frame, audio, big, small, extra_pad=0.4):
     """Still card: blurred frame, big text, small text, narration audio."""
     length = duration(audio) + extra_pad
     big_f = text_file(f"big_{idx}.txt", big)
-    small_f = text_file(f"small_{idx}.txt", small)
     vf = (
         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=25:2,eq=brightness=-0.3,"
         f"drawtext=fontfile={FONT}:textfile={big_f}:fontcolor=0xFFD400:fontsize=300:borderw=12:bordercolor=black:"
-        f"x=(w-text_w)/2:y=(h-text_h)/2-220,"
-        f"drawtext=fontfile={FONT}:textfile={small_f}:fontcolor=white:fontsize=72:borderw=6:bordercolor=black:"
-        f"x=(w-text_w)/2:y=(h/2)+180:line_spacing=18"
+        f"x=(w-text_w)/2:y=(h-text_h)/2-220"
     )
+    # One drawtext per line: newer ffmpeg draws a box glyph for embedded newlines.
+    for n, line in enumerate(small.split("\n")):
+        lf = text_file(f"small_{idx}_{n}.txt", line)
+        vf += (f",drawtext=fontfile={FONT}:textfile={lf}:fontcolor=white:fontsize=72:borderw=6:bordercolor=black:"
+               f"x=(w-text_w)/2:y=(h/2)+180+{n * 92}")
     seg = work / f"seg_{idx:02d}_card.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(frame), "-i", str(audio),
          "-vf", vf, "-t", f"{length:.2f}", "-af", "apad", *VIDEO_OUT, *AUDIO_OUT, "-shortest", str(seg)])
