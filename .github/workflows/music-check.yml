@@ -1,0 +1,43 @@
+name: Music check
+
+on:
+  workflow_dispatch:
+    inputs:
+      list_path:
+        description: 'JSON list [{key,url}] in the repo'
+        required: true
+      out_dir:
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install yt-dlp soundfile numpy
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install demucs
+      - name: Check clips
+        env:
+          LIST: ${{ inputs.list_path }}
+          OUT: ${{ inputs.out_dir }}
+        run: python scripts/music_check.py "$LIST" "$OUT"
+      - name: Save
+        env:
+          OUT: ${{ inputs.out_dir }}
+        run: |
+          git config user.name "clip-countdown-bot"
+          git config user.email "clip-countdown-bot@users.noreply.github.com"
+          git add "$OUT"
+          git commit -m "music check" || echo "nothing new"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 7; done
