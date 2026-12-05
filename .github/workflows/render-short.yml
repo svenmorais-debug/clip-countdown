@@ -30,7 +30,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install yt-dlp edge-tts
+          pip install yt-dlp edge-tts piper-tts
 
       - name: Render
         env:

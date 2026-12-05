@@ -63,8 +63,52 @@ def duration(path):
     return float(r.stdout.strip())
 
 
-async def tts(text, path):
+PIPER_VOICE = "en_US-ryan-high"
+PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high/en_US-ryan-high.onnx"
+
+
+async def edge_once(text, path):
     await edge_tts.Communicate(text, voice, rate="+10%").save(str(path))
+
+
+def edge_all(items):
+    """Microsoft Edge voices, one at a time with retries. Returns False if any line fails."""
+    import time
+    for text, path in items:
+        for attempt in range(4):
+            try:
+                asyncio.run(edge_once(text, path))
+                if path.exists() and path.stat().st_size > 1000:
+                    break
+            except Exception as e:  # rate limit / blocked IP
+                print(f"edge-tts attempt {attempt + 1} failed: {e}")
+            time.sleep(4 * (attempt + 1))
+        else:
+            return False
+    return True
+
+
+def piper_all(items):
+    """Offline fallback voice (Piper). Writes wav, converts to mp3."""
+    import urllib.request
+    import wave
+    try:
+        from piper_tts import PiperVoice
+    except ImportError:
+        from piper import PiperVoice
+    model = work / f"{PIPER_VOICE}.onnx"
+    if not model.exists():
+        urllib.request.urlretrieve(PIPER_URL, model)
+        urllib.request.urlretrieve(PIPER_URL + ".json", str(model) + ".json")
+    pv = PiperVoice.load(str(model))
+    for text, path in items:
+        wav = path.with_suffix(".wav")
+        with wave.open(str(wav), "wb") as wf:
+            if hasattr(pv, "synthesize_wav"):
+                pv.synthesize_wav(text, wf)
+            else:
+                pv.synthesize(text, wf)
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-af", "atempo=1.08", "-c:a", "libmp3lame", "-q:a", "2", str(path)])
 
 
 def ass_time(t):
@@ -148,13 +192,14 @@ for p in picks:
     if not p["file"].exists():
         run(["yt-dlp", "-q", "--no-warnings", "-f", "best[ext=mp4]/best", "-o", str(p["file"]), p["clipUrl"]])
 
-# Narration audio
-async def make_all_tts():
-    jobs = [tts(plan["intro"]["text"], work / "tts_intro.mp3"), tts(plan["outro"]["text"], work / "tts_outro.mp3")]
-    jobs += [tts(p["narration"], work / f"tts_{p['rank']}.mp3") for p in picks]
-    await asyncio.gather(*jobs)
-
-asyncio.run(make_all_tts())
+# Narration audio: one voice for the whole video
+tts_items = [(plan["intro"]["text"], work / "tts_intro.mp3"), (plan["outro"]["text"], work / "tts_outro.mp3")]
+tts_items += [(p["narration"], work / f"tts_{p['rank']}.mp3") for p in picks]
+if plan.get("tts") == "piper" or not edge_all(tts_items):
+    print("using Piper voice for all narration")
+    piper_all(tts_items)
+else:
+    print(f"using Edge voice {voice}")
 
 # Intro card uses a frame from the #1 pick
 top = min(picks, key=lambda p: p["rank"])
