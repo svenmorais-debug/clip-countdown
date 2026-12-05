@@ -1,0 +1,40 @@
+{
+ "clix_Gleaming": {
+  "musicSec": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   15
+  ],
+  "musicShare": 0.75,
+  "quietWindows": []
+ },
+ "kaicenat_Determin": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "typicalgamer_ObliqueC": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    9
+   ]
+  ]
+ }
+}
