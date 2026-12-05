@@ -1,0 +1,68 @@
+{
+  "style": "ranked",
+  "title": [
+    [
+      [
+        "TOP 5 ",
+        "white"
+      ],
+      [
+        "MOST UNHINGED",
+        "red"
+      ]
+    ],
+    [
+      [
+        "NICKEH30",
+        "green"
+      ],
+      [
+        " GTA 6 CLIPS",
+        "white"
+      ]
+    ]
+  ],
+  "subtitle": "(BEST IS LAST)",
+  "picks": [
+    {
+      "rank": 5,
+      "label": "evil",
+      "caption": "“tell me where Charles is” 😭",
+      "clipUrl": "https://www.twitch.tv/nickeh30/clip/ResilientRefinedMetalRedCoat-Y1Htgd5Ju3SCVtCl",
+      "start": 1.0,
+      "end": 12.0
+    },
+    {
+      "rank": 4,
+      "label": "the dog",
+      "caption": "“I'm so sorry” 💀",
+      "clipUrl": "https://www.twitch.tv/nickeh30/clip/HotEndearingAxeYouWHY-kfWKaCv6TwieeLgU",
+      "start": 8.0,
+      "end": 16.5
+    },
+    {
+      "rank": 3,
+      "label": "the cops",
+      "caption": "“y'all always call the cops on me” 😭",
+      "clipUrl": "https://www.twitch.tv/nickeh30/clip/AbstemiousDifficultSrirachaPanicVis-cxDVbmF73gKnGGZs",
+      "start": 15.5,
+      "end": 27.0
+    },
+    {
+      "rank": 2,
+      "label": "emergency",
+      "caption": "“the family friendly emergency has started” 🚨",
+      "clipUrl": "https://www.twitch.tv/nickeh30/clip/HeartlessSolidJalapenoKappaWealth-BqLPL7JBp3dcH7Ig",
+      "start": 0.0,
+      "end": 10.6
+    },
+    {
+      "rank": 1,
+      "label": "psycho",
+      "caption": "family friendly btw 💀🥀",
+      "clipUrl": "https://www.twitch.tv/nickeh30/clip/ModernPrettySalmonFloof-NOA94s2iCBKUu7Kb",
+      "start": 0.0,
+      "end": 12.0
+    }
+  ]
+}

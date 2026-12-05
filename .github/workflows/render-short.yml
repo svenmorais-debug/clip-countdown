@@ -29,15 +29,19 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install yt-dlp edge-tts piper-tts
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+          pip install yt-dlp edge-tts piper-tts pillow
 
       - name: Render
         env:
           RUN_TAG: ${{ inputs.run_tag }}
         run: |
           case "$RUN_TAG" in *[!A-Za-z0-9._-]*|"") echo "bad run_tag"; exit 1;; esac
-          python scripts/render_short.py "runs/$RUN_TAG/plan.json"
+          if grep -q '"style": *"ranked"' "runs/$RUN_TAG/plan.json"; then
+            python scripts/render_ranked.py "runs/$RUN_TAG/plan.json"
+          else
+            python scripts/render_short.py "runs/$RUN_TAG/plan.json"
+          fi
 
       - name: Save render to repo
         env:
