@@ -269,13 +269,18 @@ def layout_filters(crop_x, cam, cb):
          f"[bgn][gn]overlay=0:{HEAD}:shortest=1[n0]"]
     if cam:
         crop = f"crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']}"
+        if cam["x"] + cam["w"] / 2 > 0.5:      # cam on the right: keep the gameplay left of it
+            keep = f"crop=iw*{max(cam['x'], 0.3):.3f}:ih:0:0"
+        else:                                  # cam on the left: keep the gameplay right of it
+            right = min(cam["x"] + cam["w"], 0.7)
+            keep = f"crop=iw*{1 - right:.3f}:ih:iw*{right:.3f}:0"
         f += [f"[c1]{crop},scale=330:-2,pad=iw+8:ih+8:4:4:color=white,setsar=1[cs]",
               f"[n0][cs]overlay=W-w-22:{HEAD + 24}[N]",
               # split: big facecam on top, gameplay bottom
-              f"[c2]{crop},scale={W}:-2,crop={W}:{split_h}:0:(in_h-{split_h})*0.35,setsar=1[ct]",
+              f"[c2]{crop},scale={W}:{split_h}:force_original_aspect_ratio=increase,crop={W}:{split_h}:(in_w-{W})/2:(in_h-{split_h})*0.35,setsar=1[ct]",
               # drop the streamer's own cam area from the gameplay half
-              f"[g2]{trim}crop=iw*{1 - cam['x'] - cam['w']:.3f}:ih:iw*{cam['x'] + cam['w']:.3f}:0,"
-              f"scale=-2:{BODY - split_h},crop={W}:{BODY - split_h}:(in_w-{W})*0.45:0,setsar=1[gb]",
+              f"[g2]{trim}{keep},"
+              f"scale={W}:{BODY - split_h}:force_original_aspect_ratio=increase,crop={W}:{BODY - split_h}:(in_w-{W})*0.45:0,setsar=1[gb]",
               f"color=c=black:s={W}x{H}:r={FPS}[bgs]",
               f"[bgs][ct]overlay=0:{HEAD}:shortest=1[s1]",
               f"[s1][gb]overlay=0:{HEAD + split_h}[S0]",
