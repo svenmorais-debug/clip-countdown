@@ -1,0 +1,38 @@
+name: Contact sheets
+
+on:
+  workflow_dispatch:
+    inputs:
+      list_path:
+        description: 'JSON list [{key,url}] in the repo'
+        required: true
+      out_dir:
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install yt-dlp
+      - name: Build sheets
+        env:
+          LIST: ${{ inputs.list_path }}
+          OUT: ${{ inputs.out_dir }}
+        run: python scripts/contact_sheets.py "$LIST" "$OUT"
+      - name: Save
+        env:
+          OUT: ${{ inputs.out_dir }}
+        run: |
+          git config user.name "clip-countdown-bot"
+          git config user.email "clip-countdown-bot@users.noreply.github.com"
+          git add "$OUT"
+          git commit -m "contact sheets" || echo "nothing new"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 7; done
