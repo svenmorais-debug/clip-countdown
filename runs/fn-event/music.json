@@ -1,0 +1,174 @@
+{
+ "ohnepixel_callou": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    9
+   ]
+  ]
+ },
+ "kaicenat_determ": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "kaicenat_refine": {
+  "musicSec": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   18,
+   19,
+   22,
+   26,
+   27,
+   29,
+   30,
+   31,
+   36,
+   37,
+   44,
+   45,
+   47,
+   48
+  ],
+  "musicShare": 0.45,
+  "quietWindows": [
+   [
+    10,
+    18
+   ],
+   [
+    38,
+    44
+   ]
+  ]
+ },
+ "im_dontai_triump": {
+  "musicSec": [
+   10
+  ],
+  "musicShare": 0.03,
+  "quietWindows": [
+   [
+    0,
+    10
+   ],
+   [
+    11,
+    30
+   ]
+  ]
+ },
+ "ohnepixel_esteem": {
+  "musicSec": [
+   0,
+   10,
+   11,
+   20
+  ],
+  "musicShare": 0.12,
+  "quietWindows": [
+   [
+    1,
+    10
+   ],
+   [
+    12,
+    20
+   ],
+   [
+    21,
+    32
+   ]
+  ]
+ },
+ "kaicenat_deadco": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "im_dontai_scrump": {
+  "musicSec": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "musicShare": 0.77,
+  "quietWindows": []
+ },
+ "typicalgamer_obliqu": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    9
+   ]
+  ]
+ },
+ "nickeh30_grossr": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    10
+   ]
+  ]
+ },
+ "nickeh30_invent": {
+  "musicSec": [
+   0,
+   1,
+   6,
+   7,
+   15,
+   16,
+   32,
+   33,
+   34,
+   44,
+   46
+  ],
+  "musicShare": 0.21,
+  "quietWindows": [
+   [
+    8,
+    15
+   ],
+   [
+    17,
+    32
+   ],
+   [
+    35,
+    44
+   ]
+  ]
+ }
+}
