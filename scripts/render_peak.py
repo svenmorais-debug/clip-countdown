@@ -301,6 +301,35 @@ def layout_filters(crop_x, cam, cb):
     return f
 
 
+
+PIPER_VOICE = "en_US-ryan-high"
+PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high/en_US-ryan-high.onnx"
+_piper = None
+
+
+def say_wav(text, path):
+    """Short hype line before a clip (Piper voice, offline). Returns duration in seconds."""
+    global _piper
+    import urllib.request, wave
+    if _piper is None:
+        try:
+            from piper_tts import PiperVoice
+        except ImportError:
+            from piper import PiperVoice
+        model = work / f"{PIPER_VOICE}.onnx"
+        if not model.exists():
+            urllib.request.urlretrieve(PIPER_URL, model)
+            urllib.request.urlretrieve(PIPER_URL + ".json", str(model) + ".json")
+        _piper = PiperVoice.load(str(model))
+    raw = path.with_name(path.stem + "_raw.wav")
+    with wave.open(str(raw), "wb") as wf:
+        (_piper.synthesize_wav if hasattr(_piper, "synthesize_wav") else _piper.synthesize)(text, wf)
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
+         "atempo=1.12,highpass=f=90,acompressor=threshold=-18dB:ratio=3,volume=1.8", "-ar", "44100", "-ac", "2", str(path)])
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip() or 1.5)
+
 picks = plan["picks"]
 whoosh, boom = make_sfx()
 revealed = {}
@@ -359,8 +388,17 @@ for i, p in enumerate(picks):
         fc = [x.replace("{NOTE_IDX}", str(note_idx)) for x in fc]
     sfx_idx = len([x for x in inputs if x == "-i"])
     inputs += ["-i", str(whoosh)] + sum([["-i", str(boom)] for _ in beats], [])
-    mix = [f"[0:a]volume=1.0[a0]", f"[{sfx_idx}:a]volume=0.55[w]"]
+    say_dur = 0.0
+    if p.get("say"):
+        sw = work / f"say_{i}.wav"
+        say_dur = say_wav(p["say"], sw)
+        inputs += ["-i", str(sw)]
+    duck = f"volume='if(lt(t,{say_dur + 0.15:.2f}),0.22,1.0)':eval=frame" if say_dur else "volume=1.0"
+    mix = [f"[0:a]{duck}[a0]", f"[{sfx_idx}:a]volume=0.55[w]"]
     names = ["[a0]", "[w]"]
+    if say_dur:
+        mix.append(f"[{sfx_idx + 1 + len(beats)}:a]adelay=120|120,volume=1.0[say]")
+        names.append("[say]")
     for k, (a, _, _) in enumerate(beats):
         mix.append(f"[{sfx_idx + 1 + k}:a]adelay={int(a * 1000)}|{int(a * 1000)},volume=0.8[bm{k}]")
         names.append(f"[bm{k}]")
