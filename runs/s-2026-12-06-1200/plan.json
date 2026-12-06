@@ -158,7 +158,8 @@
      "end": 31.07,
      "word": "What?"
     }
-   ]
+   ],
+   "say": "Number five. He will not fit."
   },
   {
    "rank": 4,
@@ -234,7 +235,8 @@
      "end": 24.88,
      "word": "alive"
     }
-   ]
+   ],
+   "say": "Number four. Bro is just happy to be alive."
   },
   {
    "rank": 3,
@@ -553,7 +555,8 @@
    ],
    "facecam": null,
    "subscribe": true,
-   "cropBottom": 0
+   "cropBottom": 0,
+   "say": "Number three. His top song is a sound effect."
   },
   {
    "rank": 2,
@@ -1084,7 +1087,8 @@
      "end": 49.18,
      "word": "bro?"
     }
-   ]
+   ],
+   "say": "Number two. He brought a bowl to an axe fight."
   },
   {
    "rank": 1,
@@ -1463,7 +1467,8 @@
      "dur": 3.0,
      "mode": "bw"
     }
-   ]
+   ],
+   "say": "Number one. The old man had it coming."
   }
  ],
  "streamer": "caseoh_",

@@ -114,7 +114,8 @@
      "dur": 1.8,
      "mode": "split"
     }
-   ]
+   ],
+   "say": "Fortnite really said this to Nick."
   },
   {
    "rank": 2,
@@ -416,7 +417,8 @@
     "y": 0.74,
     "w": 0.2,
     "h": 0.26
-   }
+   },
+   "say": "ohnePixel's first look at Chapter 8."
   },
   {
    "rank": 3,
@@ -624,7 +626,8 @@
     "w": 0.22,
     "h": 0.44
    },
-   "subscribe": true
+   "subscribe": true,
+   "say": "Nick was not ready for this."
   },
   {
    "rank": 4,
@@ -711,7 +714,8 @@
     "y": 0.39,
     "w": 0.22,
     "h": 0.26
-   }
+   },
+   "say": "Be honest. Did you cry?"
   }
  ]
 }

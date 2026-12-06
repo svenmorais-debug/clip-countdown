@@ -579,7 +579,8 @@
      "word": "it."
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number five. Peanut thought it was over."
   },
   {
    "rank": 4,
@@ -981,7 +982,8 @@
      "word": "not"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number four. Delete it."
   },
   {
    "rank": 3,
@@ -1595,7 +1597,8 @@
    ],
    "facecam": null,
    "subscribe": true,
-   "cropBottom": 0
+   "cropBottom": 0,
+   "say": "Number three. Marlon almost lost it."
   },
   {
    "rank": 2,
@@ -1828,7 +1831,8 @@
     "w": 0.12,
     "h": 0.16
    },
-   "cropBottom": 0
+   "cropBottom": 0,
+   "say": "Number two. CaseOh needs answers."
   },
   {
    "rank": 1,
@@ -2372,7 +2376,8 @@
      "dur": 2.0,
      "mode": "split"
     }
-   ]
+   ],
+   "say": "Number one. This was crazy."
   }
  ],
  "cropBottom": 0.12

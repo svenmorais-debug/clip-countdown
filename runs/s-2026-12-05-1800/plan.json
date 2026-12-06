@@ -329,7 +329,8 @@
      "word": "bro"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number five. Lacy is not impressed."
   },
   {
    "rank": 4,
@@ -866,7 +867,8 @@
      "word": "that"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number four. Silky runs into Ron."
   },
   {
    "rank": 3,
@@ -1159,7 +1161,8 @@
     }
    ],
    "facecam": null,
-   "subscribe": true
+   "subscribe": true,
+   "say": "Number three. You can't take Ron anywhere."
   },
   {
    "rank": 2,
@@ -1666,7 +1669,8 @@
      "word": "AI"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number two. Stable versus the AI."
   },
   {
    "rank": 1,
@@ -1908,7 +1912,8 @@
      "word": "again"
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number one. This was crazy."
   }
  ],
  "cropBottom": 0.0

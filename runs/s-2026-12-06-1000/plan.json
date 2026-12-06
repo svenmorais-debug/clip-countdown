@@ -503,7 +503,8 @@
      "end": 29.92,
      "word": "here?"
     }
-   ]
+   ],
+   "say": "Number five. Marlon's shirt shrunk."
   },
   {
    "rank": 4,
@@ -640,7 +641,8 @@
      "word": "happen."
     }
    ],
-   "facecam": null
+   "facecam": null,
+   "say": "Number four. The plane is going down."
   },
   {
    "rank": 3,
@@ -753,7 +755,8 @@
     }
    ],
    "facecam": null,
-   "subscribe": true
+   "subscribe": true,
+   "say": "Number three. Wait for the landing."
   },
   {
    "rank": 2,
@@ -1034,7 +1037,8 @@
      "end": 38.51,
      "word": "now"
     }
-   ]
+   ],
+   "say": "Number two. Nick adopted a flamingo."
   },
   {
    "rank": 1,
@@ -1437,7 +1441,8 @@
      "dur": 2.5,
      "mode": "bw"
     }
-   ]
+   ],
+   "say": "Number one. Nick met his match."
   }
  ],
  "cropBottom": 0.12
