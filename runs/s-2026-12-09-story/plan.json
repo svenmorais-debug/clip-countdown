@@ -20,7 +20,7 @@
   ]
  ],
  "watermark": "@theclipcountdownyt",
- "cropBottom": 0.12,
+ "cropBottom": 0.2,
  "picks": [
   {
    "rank": 1,
@@ -367,7 +367,12 @@
      "word": "up"
     }
    ],
-   "facecam": null,
+   "facecam": {
+    "x": 0,
+    "y": 0.04,
+    "w": 0.12,
+    "h": 0.21
+   },
    "subscribe": true
   }
  ]
