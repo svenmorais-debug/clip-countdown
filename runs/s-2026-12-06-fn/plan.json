@@ -420,214 +420,6 @@
   },
   {
    "rank": 3,
-   "label": "Kai Cenat 😶",
-   "note": "Kai was NOT ready",
-   "streamer": "kaicenat",
-   "clipUrl": "https://www.twitch.tv/kaicenat/clip/RefinedObliquePresidentAMPEnergy-eZFGFdooIrPPviDS",
-   "start": 10.5,
-   "end": 18.0,
-   "words": [
-    {
-     "start": 0.0,
-     "end": 0.0,
-     "word": "You"
-    },
-    {
-     "start": 0.0,
-     "end": 0.2,
-     "word": "just"
-    },
-    {
-     "start": 0.2,
-     "end": 0.46,
-     "word": "lie"
-    },
-    {
-     "start": 0.46,
-     "end": 0.78,
-     "word": "down,"
-    },
-    {
-     "start": 0.96,
-     "end": 1.52,
-     "word": "ay,"
-    },
-    {
-     "start": 2.06,
-     "end": 2.52,
-     "word": "ay,"
-    },
-    {
-     "start": 2.78,
-     "end": 2.78,
-     "word": "ay,"
-    },
-    {
-     "start": 2.78,
-     "end": 3.08,
-     "word": "ay."
-    },
-    {
-     "start": 8.39,
-     "end": 8.71,
-     "word": "I"
-    },
-    {
-     "start": 8.71,
-     "end": 8.81,
-     "word": "just"
-    },
-    {
-     "start": 8.81,
-     "end": 8.91,
-     "word": "want"
-    },
-    {
-     "start": 8.91,
-     "end": 9.09,
-     "word": "you"
-    },
-    {
-     "start": 9.09,
-     "end": 9.19,
-     "word": "to"
-    },
-    {
-     "start": 9.19,
-     "end": 9.35,
-     "word": "know"
-    },
-    {
-     "start": 9.35,
-     "end": 10.21,
-     "word": "we're"
-    },
-    {
-     "start": 10.21,
-     "end": 10.31,
-     "word": "out"
-    },
-    {
-     "start": 10.31,
-     "end": 10.39,
-     "word": "of"
-    },
-    {
-     "start": 10.39,
-     "end": 10.61,
-     "word": "time."
-    },
-    {
-     "start": 11.85,
-     "end": 12.19,
-     "word": "Guys?"
-    },
-    {
-     "start": 12.99,
-     "end": 13.03,
-     "word": "You"
-    },
-    {
-     "start": 13.03,
-     "end": 13.19,
-     "word": "want?"
-    },
-    {
-     "start": 13.47,
-     "end": 13.61,
-     "word": "I"
-    },
-    {
-     "start": 33.68,
-     "end": 33.82,
-     "word": "just"
-    },
-    {
-     "start": 33.82,
-     "end": 33.94,
-     "word": "want"
-    },
-    {
-     "start": 33.94,
-     "end": 34.1,
-     "word": "to"
-    },
-    {
-     "start": 34.1,
-     "end": 34.1,
-     "word": "know,"
-    },
-    {
-     "start": 34.18,
-     "end": 34.4,
-     "word": "lobby."
-    },
-    {
-     "start": 34.78,
-     "end": 34.92,
-     "word": "I"
-    },
-    {
-     "start": 34.92,
-     "end": 35.04,
-     "word": "just"
-    },
-    {
-     "start": 35.04,
-     "end": 35.14,
-     "word": "want"
-    },
-    {
-     "start": 35.14,
-     "end": 35.22,
-     "word": "to"
-    },
-    {
-     "start": 35.22,
-     "end": 35.22,
-     "word": "know,"
-    },
-    {
-     "start": 35.3,
-     "end": 35.3,
-     "word": "I"
-    },
-    {
-     "start": 35.3,
-     "end": 35.38,
-     "word": "just"
-    },
-    {
-     "start": 35.38,
-     "end": 35.5,
-     "word": "want"
-    },
-    {
-     "start": 35.5,
-     "end": 35.52,
-     "word": "to"
-    },
-    {
-     "start": 35.52,
-     "end": 35.74,
-     "word": "know,"
-    },
-    {
-     "start": 35.92,
-     "end": 36.06,
-     "word": "lobby."
-    }
-   ],
-   "facecam": {
-    "x": 0,
-    "y": 0.05,
-    "w": 0.11,
-    "h": 0.18
-   },
-   "subscribe": true
-  },
-  {
-   "rank": 4,
    "label": "NickEh30 😱",
    "note": "the boss fight went crazy",
    "streamer": "nickeh30",
@@ -831,10 +623,11 @@
     "y": 0,
     "w": 0.17,
     "h": 0.36
-   }
+   },
+   "subscribe": true
   },
   {
-   "rank": 5,
+   "rank": 4,
    "label": "TypicalGamer 🥲",
    "note": "be honest, did you cry?",
    "streamer": "typicalgamer",
@@ -913,12 +706,7 @@
      "word": "cry"
     }
    ],
-   "facecam": {
-    "x": 0,
-    "y": 0.58,
-    "w": 0.12,
-    "h": 0.28
-   }
+   "facecam": null
   }
  ]
 }
