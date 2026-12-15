@@ -710,7 +710,8 @@
    ],
    "facecam": null,
    "cropX": 0.5,
-   "say": "Is Pdy down?"
+   "say": "Is Pdy down?",
+   "vocalsOnly": true
   },
   {
    "rank": 1,
