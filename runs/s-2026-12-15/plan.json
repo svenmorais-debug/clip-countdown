@@ -695,7 +695,8 @@
    "facecam": null,
    "cropX": 0.5,
    "say": "Lacy's bike had other plans.",
-   "subscribe": true
+   "subscribe": true,
+   "vocalsOnly": true
   },
   {
    "rank": 2,
@@ -708,7 +709,8 @@
    "words": [],
    "facecam": null,
    "cropX": 0.45,
-   "say": "Somebody borrowed the wrong bike."
+   "say": "Somebody borrowed the wrong bike.",
+   "vocalsOnly": true
   },
   {
    "rank": 1,
@@ -721,7 +723,8 @@
    "words": [],
    "facecam": null,
    "cropX": 0.45,
-   "say": "Number one. Braeden, no."
+   "say": "Number one. Braeden, no.",
+   "vocalsOnly": true
   }
  ]
 }

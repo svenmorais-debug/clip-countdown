@@ -30,6 +30,8 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji
           pip install yt-dlp pillow edge-tts piper-tts
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install demucs soundfile
       - name: Render
         env:
           RUN_TAG: ${{ matrix.run_tag }}

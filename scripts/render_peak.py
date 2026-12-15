@@ -338,6 +338,17 @@ for i, p in enumerate(picks):
     clip = work / f"clip_{p['rank']}.mp4"
     if not clip.exists():
         run(["yt-dlp", "-q", "--no-warnings", "-f", "best[ext=mp4]/best", "-o", str(clip), p["clipUrl"]])
+    if p.get("vocalsOnly"):
+        # Background music in the clip: keep only the voices (Demucs vocals stem), drop the music entirely.
+        vclip = work / f"clip_{p['rank']}_voc.mp4"
+        if not vclip.exists():
+            wav = work / f"clip_{p['rank']}.wav"
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(clip), "-ac", "2", "-ar", "44100", str(wav)])
+            run(["python", "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", str(work / "sep"), str(wav)])
+            voc = work / "sep" / "htdemucs" / wav.stem / "vocals.wav"
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(clip), "-i", str(voc), "-map", "0:v", "-map", "1:a",
+                 "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(vclip)])
+        clip = vclip
     start, length = float(p["start"]), float(p["end"]) - float(p["start"])
     revealed[p["rank"]] = p.get("label", "")
     ov = work / f"ov_{i}.png"
