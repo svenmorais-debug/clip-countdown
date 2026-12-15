@@ -1,0 +1,154 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "CASEOH ",
+    "white"
+   ],
+   [
+    "SAW A",
+    "green"
+   ]
+  ],
+  [
+   [
+    "TRACK ",
+    "red"
+   ],
+   [
+    "STAR",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "CaseOh 🏃",
+   "note": "he was POWER WALKING",
+   "streamer": "caseoh_",
+   "clipUrl": "https://www.twitch.tv/caseoh_/clip/PiliableWrongLarkFutureMan-F-Z2AoulAdkplwnj",
+   "start": 0.5,
+   "end": 26.0,
+   "words": [
+    {
+     "start": 0.94,
+     "end": 1.46,
+     "word": "We're"
+    },
+    {
+     "start": 1.46,
+     "end": 1.68,
+     "word": "dead"
+    },
+    {
+     "start": 16.3,
+     "end": 17.02,
+     "word": "Was"
+    },
+    {
+     "start": 17.02,
+     "end": 17.12,
+     "word": "that"
+    },
+    {
+     "start": 17.12,
+     "end": 17.24,
+     "word": "the"
+    },
+    {
+     "start": 17.24,
+     "end": 17.36,
+     "word": "whole"
+    },
+    {
+     "start": 17.36,
+     "end": 17.56,
+     "word": "mayor"
+    },
+    {
+     "start": 17.56,
+     "end": 17.72,
+     "word": "for"
+    },
+    {
+     "start": 17.72,
+     "end": 17.98,
+     "word": "last"
+    },
+    {
+     "start": 17.98,
+     "end": 18.28,
+     "word": "night?"
+    },
+    {
+     "start": 18.38,
+     "end": 18.66,
+     "word": "Bro"
+    },
+    {
+     "start": 18.66,
+     "end": 19.06,
+     "word": "was"
+    },
+    {
+     "start": 19.06,
+     "end": 19.78,
+     "word": "power"
+    },
+    {
+     "start": 19.78,
+     "end": 20.5,
+     "word": "walking"
+    },
+    {
+     "start": 21.46,
+     "end": 22.18,
+     "word": "What"
+    },
+    {
+     "start": 22.18,
+     "end": 22.9,
+     "word": "was"
+    },
+    {
+     "start": 22.9,
+     "end": 23.36,
+     "word": "that"
+    },
+    {
+     "start": 23.36,
+     "end": 23.86,
+     "word": "dude"
+    },
+    {
+     "start": 23.86,
+     "end": 24.18,
+     "word": "was"
+    },
+    {
+     "start": 24.18,
+     "end": 24.64,
+     "word": "straight"
+    },
+    {
+     "start": 24.64,
+     "end": 25.56,
+     "word": "school?"
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.12,
+    "w": 0.2,
+    "h": 0.3
+   },
+   "cropX": 0.5,
+   "say": "CaseOh was not ready for this guy.",
+   "subscribe": true
+  }
+ ]
+}

@@ -1,0 +1,943 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "JYNXZI ",
+    "white"
+   ],
+   [
+    "IS A",
+    "green"
+   ]
+  ],
+  [
+   [
+    "GENIUS ",
+    "red"
+   ],
+   [
+    "NOW",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "Jynxzi ♟️",
+   "note": "\"the alien gambit\"",
+   "streamer": "Jynxzi",
+   "clipUrl": "https://www.twitch.tv/jynxzi/clip/RacyShinyMeatloafBlargNaut-3QeWEvqVGvPfHWc5",
+   "start": 6.0,
+   "end": 21.5,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.08,
+     "word": "kick"
+    },
+    {
+     "start": 0.08,
+     "end": 0.22,
+     "word": "it"
+    },
+    {
+     "start": 0.22,
+     "end": 0.44,
+     "word": "out."
+    },
+    {
+     "start": 1.8,
+     "end": 2.16,
+     "word": "Kick"
+    },
+    {
+     "start": 2.16,
+     "end": 2.36,
+     "word": "it"
+    },
+    {
+     "start": 2.36,
+     "end": 2.62,
+     "word": "out"
+    },
+    {
+     "start": 2.62,
+     "end": 2.94,
+     "word": "because"
+    },
+    {
+     "start": 2.94,
+     "end": 3.14,
+     "word": "when"
+    },
+    {
+     "start": 3.14,
+     "end": 3.24,
+     "word": "it"
+    },
+    {
+     "start": 3.24,
+     "end": 3.42,
+     "word": "moves,"
+    },
+    {
+     "start": 3.6,
+     "end": 3.6,
+     "word": "you"
+    },
+    {
+     "start": 3.6,
+     "end": 3.8,
+     "word": "take"
+    },
+    {
+     "start": 3.8,
+     "end": 3.98,
+     "word": "the"
+    },
+    {
+     "start": 3.98,
+     "end": 4.14,
+     "word": "point,"
+    },
+    {
+     "start": 4.48,
+     "end": 4.7,
+     "word": "alien"
+    },
+    {
+     "start": 4.7,
+     "end": 5.26,
+     "word": "gambit."
+    },
+    {
+     "start": 5.4,
+     "end": 5.64,
+     "word": "Guys,"
+    },
+    {
+     "start": 5.88,
+     "end": 6.18,
+     "word": "listen,"
+    },
+    {
+     "start": 6.32,
+     "end": 6.44,
+     "word": "bro,"
+    },
+    {
+     "start": 6.76,
+     "end": 6.84,
+     "word": "you"
+    },
+    {
+     "start": 6.84,
+     "end": 7.02,
+     "word": "guys"
+    },
+    {
+     "start": 7.02,
+     "end": 7.14,
+     "word": "are"
+    },
+    {
+     "start": 7.14,
+     "end": 7.38,
+     "word": "not"
+    },
+    {
+     "start": 7.38,
+     "end": 7.7,
+     "word": "yo,"
+    },
+    {
+     "start": 7.86,
+     "end": 8.0,
+     "word": "yo,"
+    },
+    {
+     "start": 8.18,
+     "end": 8.32,
+     "word": "chat,"
+    },
+    {
+     "start": 8.5,
+     "end": 8.56,
+     "word": "you"
+    },
+    {
+     "start": 8.56,
+     "end": 8.68,
+     "word": "are"
+    },
+    {
+     "start": 8.68,
+     "end": 8.9,
+     "word": "not"
+    },
+    {
+     "start": 8.9,
+     "end": 9.2,
+     "word": "witty"
+    },
+    {
+     "start": 9.2,
+     "end": 9.64,
+     "word": "alien."
+    },
+    {
+     "start": 10.88,
+     "end": 11.24,
+     "word": "Bro,"
+    },
+    {
+     "start": 11.38,
+     "end": 11.54,
+     "word": "I'm"
+    },
+    {
+     "start": 11.54,
+     "end": 11.62,
+     "word": "gonna"
+    },
+    {
+     "start": 11.62,
+     "end": 12.06,
+     "word": "stop,"
+    },
+    {
+     "start": 12.26,
+     "end": 12.38,
+     "word": "bro,"
+    },
+    {
+     "start": 12.6,
+     "end": 12.66,
+     "word": "you're"
+    },
+    {
+     "start": 12.66,
+     "end": 12.82,
+     "word": "not"
+    },
+    {
+     "start": 12.82,
+     "end": 13.08,
+     "word": "witty"
+    },
+    {
+     "start": 13.08,
+     "end": 13.42,
+     "word": "alien."
+    },
+    {
+     "start": 13.58,
+     "end": 13.64,
+     "word": "You"
+    },
+    {
+     "start": 13.64,
+     "end": 13.88,
+     "word": "can't"
+    },
+    {
+     "start": 13.88,
+     "end": 13.92,
+     "word": "do"
+    },
+    {
+     "start": 13.92,
+     "end": 14.02,
+     "word": "the"
+    },
+    {
+     "start": 14.02,
+     "end": 14.24,
+     "word": "alien"
+    },
+    {
+     "start": 14.24,
+     "end": 14.7,
+     "word": "gambit."
+    },
+    {
+     "start": 15.98,
+     "end": 16.1,
+     "word": "Witty"
+    },
+    {
+     "start": 16.1,
+     "end": 16.5,
+     "word": "alien,"
+    },
+    {
+     "start": 16.7,
+     "end": 16.94,
+     "word": "that's"
+    },
+    {
+     "start": 16.94,
+     "end": 17.06,
+     "word": "his"
+    },
+    {
+     "start": 17.06,
+     "end": 17.54,
+     "word": "gambit,"
+    },
+    {
+     "start": 17.62,
+     "end": 17.78,
+     "word": "his"
+    },
+    {
+     "start": 17.78,
+     "end": 18.02,
+     "word": "legacy."
+    },
+    {
+     "start": 18.36,
+     "end": 18.44,
+     "word": "You"
+    },
+    {
+     "start": 18.44,
+     "end": 18.64,
+     "word": "cannot"
+    },
+    {
+     "start": 18.64,
+     "end": 18.88,
+     "word": "do"
+    },
+    {
+     "start": 18.88,
+     "end": 19.06,
+     "word": "that,"
+    },
+    {
+     "start": 19.18,
+     "end": 19.24,
+     "word": "bro."
+    },
+    {
+     "start": 20.16,
+     "end": 20.52,
+     "word": "We"
+    },
+    {
+     "start": 20.52,
+     "end": 20.8,
+     "word": "are."
+    },
+    {
+     "start": 20.94,
+     "end": 21.04,
+     "word": "No,"
+    },
+    {
+     "start": 21.1,
+     "end": 21.18,
+     "word": "you're"
+    },
+    {
+     "start": 21.18,
+     "end": 21.34,
+     "word": "not,"
+    },
+    {
+     "start": 21.46,
+     "end": 21.54,
+     "word": "you're"
+    },
+    {
+     "start": 21.54,
+     "end": 21.68,
+     "word": "not"
+    },
+    {
+     "start": 21.68,
+     "end": 21.9,
+     "word": "witty"
+    },
+    {
+     "start": 21.9,
+     "end": 22.28,
+     "word": "alien,"
+    },
+    {
+     "start": 22.4,
+     "end": 22.5,
+     "word": "buddy."
+    },
+    {
+     "start": 23.22,
+     "end": 23.32,
+     "word": "I"
+    },
+    {
+     "start": 23.32,
+     "end": 23.4,
+     "word": "want"
+    },
+    {
+     "start": 23.4,
+     "end": 23.46,
+     "word": "to"
+    },
+    {
+     "start": 23.46,
+     "end": 23.56,
+     "word": "know"
+    },
+    {
+     "start": 23.56,
+     "end": 23.74,
+     "word": "you're"
+    },
+    {
+     "start": 23.74,
+     "end": 24.0,
+     "word": "winning."
+    },
+    {
+     "start": 26.9,
+     "end": 27.26,
+     "word": "My"
+    },
+    {
+     "start": 27.26,
+     "end": 27.88,
+     "word": "legacy."
+    },
+    {
+     "start": 28.36,
+     "end": 28.7,
+     "word": "Night"
+    },
+    {
+     "start": 28.7,
+     "end": 28.82,
+     "word": "of"
+    },
+    {
+     "start": 28.82,
+     "end": 29.08,
+     "word": "six"
+    },
+    {
+     "start": 29.08,
+     "end": 29.34,
+     "word": "is"
+    },
+    {
+     "start": 29.34,
+     "end": 29.6,
+     "word": "again."
+    }
+   ],
+   "facecam": {
+    "x": 0.73,
+    "y": 0.62,
+    "w": 0.27,
+    "h": 0.38
+   },
+   "cropX": 0.3,
+   "say": "Jynxzi stole the alien gambit."
+  },
+  {
+   "rank": 2,
+   "label": "Jynxzi 🤯",
+   "note": "his best Krillion run EVER",
+   "streamer": "Jynxzi",
+   "clipUrl": "https://www.twitch.tv/jynxzi/clip/SparklingOutstandingBaguetteNononoCat-9h1UzvJCjpXQD647",
+   "start": 30.0,
+   "end": 46.5,
+   "words": [
+    {
+     "start": 4.82,
+     "end": 5.28,
+     "word": "I"
+    },
+    {
+     "start": 5.28,
+     "end": 5.34,
+     "word": "mean,"
+    },
+    {
+     "start": 5.38,
+     "end": 5.46,
+     "word": "bro,"
+    },
+    {
+     "start": 5.56,
+     "end": 5.58,
+     "word": "as"
+    },
+    {
+     "start": 5.58,
+     "end": 5.7,
+     "word": "long"
+    },
+    {
+     "start": 5.7,
+     "end": 5.88,
+     "word": "as"
+    },
+    {
+     "start": 5.88,
+     "end": 5.96,
+     "word": "we're"
+    },
+    {
+     "start": 5.96,
+     "end": 6.0,
+     "word": "not"
+    },
+    {
+     "start": 6.0,
+     "end": 6.16,
+     "word": "getting"
+    },
+    {
+     "start": 6.16,
+     "end": 6.42,
+     "word": "plus"
+    },
+    {
+     "start": 6.42,
+     "end": 6.68,
+     "word": "10"
+    },
+    {
+     "start": 6.68,
+     "end": 6.9,
+     "word": "like"
+    },
+    {
+     "start": 6.9,
+     "end": 7.38,
+     "word": "towel"
+    },
+    {
+     "start": 7.38,
+     "end": 7.66,
+     "word": "there"
+    },
+    {
+     "start": 7.66,
+     "end": 7.88,
+     "word": "would"
+    },
+    {
+     "start": 7.88,
+     "end": 7.96,
+     "word": "have"
+    },
+    {
+     "start": 7.96,
+     "end": 8.06,
+     "word": "been"
+    },
+    {
+     "start": 8.06,
+     "end": 8.26,
+     "word": "plus"
+    },
+    {
+     "start": 8.26,
+     "end": 8.54,
+     "word": "10"
+    },
+    {
+     "start": 8.54,
+     "end": 9.34,
+     "word": "Bro,"
+    },
+    {
+     "start": 9.44,
+     "end": 9.54,
+     "word": "we"
+    },
+    {
+     "start": 9.54,
+     "end": 9.66,
+     "word": "could"
+    },
+    {
+     "start": 9.66,
+     "end": 9.8,
+     "word": "get"
+    },
+    {
+     "start": 9.8,
+     "end": 10.24,
+     "word": "400"
+    },
+    {
+     "start": 10.24,
+     "end": 10.52,
+     "word": "reading"
+    },
+    {
+     "start": 10.52,
+     "end": 10.8,
+     "word": "back"
+    },
+    {
+     "start": 10.8,
+     "end": 10.94,
+     "word": "-to"
+    },
+    {
+     "start": 10.94,
+     "end": 11.02,
+     "word": "-back"
+    },
+    {
+     "start": 11.02,
+     "end": 11.24,
+     "word": "deep"
+    },
+    {
+     "start": 11.24,
+     "end": 11.48,
+     "word": "cuts"
+    },
+    {
+     "start": 11.48,
+     "end": 11.74,
+     "word": "though"
+    },
+    {
+     "start": 11.74,
+     "end": 12.14,
+     "word": "back"
+    },
+    {
+     "start": 12.14,
+     "end": 12.34,
+     "word": "-to"
+    },
+    {
+     "start": 12.34,
+     "end": 12.52,
+     "word": "-back"
+    },
+    {
+     "start": 12.52,
+     "end": 12.74,
+     "word": "deep"
+    },
+    {
+     "start": 12.74,
+     "end": 13.06,
+     "word": "cuts"
+    },
+    {
+     "start": 13.06,
+     "end": 13.18,
+     "word": "and"
+    },
+    {
+     "start": 13.18,
+     "end": 13.3,
+     "word": "we"
+    },
+    {
+     "start": 13.3,
+     "end": 13.5,
+     "word": "clutch"
+    },
+    {
+     "start": 13.5,
+     "end": 14.02,
+     "word": "400"
+    },
+    {
+     "start": 15.84,
+     "end": 16.28,
+     "word": "Name"
+    },
+    {
+     "start": 16.28,
+     "end": 16.72,
+     "word": "a"
+    },
+    {
+     "start": 16.72,
+     "end": 16.96,
+     "word": "field"
+    },
+    {
+     "start": 16.96,
+     "end": 17.26,
+     "word": "of"
+    },
+    {
+     "start": 18.02,
+     "end": 18.46,
+     "word": "Science"
+    },
+    {
+     "start": 18.46,
+     "end": 18.9,
+     "word": "aerospace"
+    },
+    {
+     "start": 18.9,
+     "end": 19.56,
+     "word": "engineering."
+    },
+    {
+     "start": 19.92,
+     "end": 20.36,
+     "word": "Oh"
+    },
+    {
+     "start": 22.82,
+     "end": 23.42,
+     "word": "nuclear"
+    },
+    {
+     "start": 27.52,
+     "end": 27.96,
+     "word": "Aerospace"
+    },
+    {
+     "start": 27.96,
+     "end": 28.76,
+     "word": "Space"
+    },
+    {
+     "start": 30.04,
+     "end": 30.48,
+     "word": "Yes,"
+    },
+    {
+     "start": 34.63,
+     "end": 34.81,
+     "word": "oh"
+    },
+    {
+     "start": 34.81,
+     "end": 34.93,
+     "word": "my"
+    },
+    {
+     "start": 34.93,
+     "end": 35.11,
+     "word": "god,"
+    },
+    {
+     "start": 35.33,
+     "end": 35.45,
+     "word": "come"
+    },
+    {
+     "start": 35.45,
+     "end": 35.73,
+     "word": "on"
+    },
+    {
+     "start": 35.73,
+     "end": 36.93,
+     "word": "bro"
+    },
+    {
+     "start": 37.91,
+     "end": 38.55,
+     "word": "This"
+    },
+    {
+     "start": 38.55,
+     "end": 38.75,
+     "word": "is"
+    },
+    {
+     "start": 38.75,
+     "end": 38.93,
+     "word": "my"
+    },
+    {
+     "start": 38.93,
+     "end": 39.33,
+     "word": "best"
+    },
+    {
+     "start": 39.33,
+     "end": 39.77,
+     "word": "Krillian"
+    },
+    {
+     "start": 39.77,
+     "end": 39.97,
+     "word": "run"
+    },
+    {
+     "start": 39.97,
+     "end": 40.31,
+     "word": "of"
+    },
+    {
+     "start": 40.31,
+     "end": 40.49,
+     "word": "all"
+    },
+    {
+     "start": 40.49,
+     "end": 40.79,
+     "word": "time."
+    },
+    {
+     "start": 41.29,
+     "end": 41.39,
+     "word": "If"
+    },
+    {
+     "start": 41.39,
+     "end": 41.51,
+     "word": "I"
+    },
+    {
+     "start": 41.51,
+     "end": 41.63,
+     "word": "can"
+    },
+    {
+     "start": 41.63,
+     "end": 41.79,
+     "word": "get"
+    },
+    {
+     "start": 41.79,
+     "end": 42.29,
+     "word": "65"
+    },
+    {
+     "start": 42.29,
+     "end": 42.85,
+     "word": "points"
+    },
+    {
+     "start": 42.85,
+     "end": 43.09,
+     "word": "or"
+    },
+    {
+     "start": 43.09,
+     "end": 43.33,
+     "word": "more"
+    },
+    {
+     "start": 43.33,
+     "end": 44.33,
+     "word": "I"
+    },
+    {
+     "start": 44.33,
+     "end": 44.49,
+     "word": "will"
+    },
+    {
+     "start": 44.49,
+     "end": 44.67,
+     "word": "get"
+    },
+    {
+     "start": 44.67,
+     "end": 44.87,
+     "word": "my"
+    },
+    {
+     "start": 44.87,
+     "end": 45.27,
+     "word": "first"
+    },
+    {
+     "start": 45.27,
+     "end": 45.47,
+     "word": "ever"
+    },
+    {
+     "start": 45.47,
+     "end": 45.95,
+     "word": "400"
+    },
+    {
+     "start": 45.95,
+     "end": 46.27,
+     "word": "score"
+    },
+    {
+     "start": 48.06,
+     "end": 48.52,
+     "word": "Name"
+    },
+    {
+     "start": 48.52,
+     "end": 48.72,
+     "word": "a"
+    },
+    {
+     "start": 48.72,
+     "end": 49.08,
+     "word": "game"
+    },
+    {
+     "start": 49.08,
+     "end": 49.5,
+     "word": "you"
+    },
+    {
+     "start": 49.5,
+     "end": 49.66,
+     "word": "can"
+    },
+    {
+     "start": 49.66,
+     "end": 49.98,
+     "word": "play"
+    },
+    {
+     "start": 49.98,
+     "end": 50.34,
+     "word": "without"
+    },
+    {
+     "start": 50.34,
+     "end": 50.84,
+     "word": "any"
+    },
+    {
+     "start": 50.84,
+     "end": 51.48,
+     "word": "equipment"
+    },
+    {
+     "start": 55.17,
+     "end": 55.71,
+     "word": "Staring"
+    },
+    {
+     "start": 55.71,
+     "end": 56.11,
+     "word": "contest"
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.6,
+    "w": 0.29,
+    "h": 0.35
+   },
+   "cropX": 0.5,
+   "say": "Then he had his best run ever.",
+   "subscribe": true
+  }
+ ]
+}
