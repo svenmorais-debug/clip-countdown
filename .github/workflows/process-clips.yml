@@ -66,6 +66,7 @@ jobs:
           git push
 
       - name: Keep clip videos for the render step
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: clips-${{ inputs.run_tag }}
