@@ -267,12 +267,13 @@ def loudest(clip, start, length, win=1.5):
     return sums.index(max(sums)) * 0.25
 
 
-def layout_filters(crop_x, cam, cb):
+def layout_filters(crop_x, cam, cb, bright=0.0):
     """Three full-frame layouts built from one input: normal, split, split in black and white."""
     split_h = BODY // 2
     cb = float(cb or 0)       # trim the streamer's own burned-in subtitles
     trim = f"crop=iw:ih*{1 - cb:.3f}:0:0," if cb else ""
-    f = [f"[0:v]split=4[g1][c1][g2][c2]",
+    pre = f"eq=brightness={bright:.2f}:gamma={1 + bright * 5:.2f}," if bright else ""
+    f = [f"[0:v]{pre}split=4[g1][c1][g2][c2]",
          # normal: gameplay full-bleed under the header, small facecam top-right
          f"[g1]{trim}scale=-2:{BODY},crop={W}:{BODY}:(in_w-{W})*{crop_x}:0,setsar=1[gn]",
          f"color=c=black:s={W}x{H}:r={FPS}[bgn]",
@@ -367,7 +368,7 @@ for i, p in enumerate(picks):
         t = loudest(clip, start, length) if b["t"] == "auto" else float(b["t"])
         beats.append((max(0.0, t), min(length, t + float(b.get("dur", 2.0))), b.get("mode", "split")))
 
-    fc = layout_filters(float(p.get("cropX", 0.5)), cam, cb)
+    fc = layout_filters(float(p.get("cropX", 0.5)), cam, cb, float(p.get("brighten", 0)))
     cur = "N"
     if cam:
         for mode, label in (("split", "S"), ("bw", "B")):

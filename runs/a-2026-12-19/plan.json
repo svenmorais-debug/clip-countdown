@@ -148,7 +148,8 @@
    },
    "cropX": 0.5,
    "say": "CaseOh was not ready for this guy.",
-   "subscribe": true
+   "subscribe": true,
+   "brighten": 0.12
   }
  ]
 }
