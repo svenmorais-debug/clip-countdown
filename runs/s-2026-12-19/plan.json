@@ -1,0 +1,452 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "FORTNITE ",
+    "white"
+   ],
+   [
+    "STREAMERS",
+    "green"
+   ]
+  ],
+  [
+   [
+    "WENT CRAZY ",
+    "red"
+   ],
+   [
+    "THIS WEEK",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "NickEh30 😂",
+   "note": "any final emotes?",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/CrunchyWanderingSwanCeilingCat-nK5FBBXXXAopu3S9",
+   "start": 0.0,
+   "end": 10.6,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.24,
+     "word": "Dohran,"
+    },
+    {
+     "start": 0.3,
+     "end": 0.6,
+     "word": "dohran,"
+    },
+    {
+     "start": 0.8,
+     "end": 0.92,
+     "word": "and"
+    },
+    {
+     "start": 0.92,
+     "end": 0.98,
+     "word": "he"
+    },
+    {
+     "start": 0.98,
+     "end": 1.28,
+     "word": "finally"
+    },
+    {
+     "start": 1.28,
+     "end": 1.7,
+     "word": "modes."
+    },
+    {
+     "start": 2.8,
+     "end": 3.3,
+     "word": "Hahahaha,"
+    },
+    {
+     "start": 3.9,
+     "end": 4.2,
+     "word": "pros"
+    },
+    {
+     "start": 4.2,
+     "end": 4.66,
+     "word": "-begin."
+    },
+    {
+     "start": 5.36,
+     "end": 5.54,
+     "word": "Begin'"
+    },
+    {
+     "start": 5.54,
+     "end": 5.6,
+     "word": "a"
+    },
+    {
+     "start": 5.6,
+     "end": 5.7,
+     "word": "little"
+    },
+    {
+     "start": 5.7,
+     "end": 5.88,
+     "word": "more,"
+    },
+    {
+     "start": 5.96,
+     "end": 6.04,
+     "word": "bro."
+    },
+    {
+     "start": 6.46,
+     "end": 6.64,
+     "word": "Begin'"
+    },
+    {
+     "start": 6.64,
+     "end": 6.72,
+     "word": "a"
+    },
+    {
+     "start": 6.72,
+     "end": 6.84,
+     "word": "little"
+    },
+    {
+     "start": 6.84,
+     "end": 7.1,
+     "word": "more."
+    },
+    {
+     "start": 9.02,
+     "end": 9.52,
+     "word": "Hahahaha."
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.17,
+    "w": 0.22,
+    "h": 0.44
+   },
+   "cropX": 0.5,
+   "say": "Nick gave him one last chance."
+  },
+  {
+   "rank": 2,
+   "label": "NickEh30 🧙",
+   "note": "\"I'm a wizard, Patty\"",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/TriangularVibrantMartenTBCheesePull-ENHeo6SN9JWOBKqd",
+   "start": 1.0,
+   "end": 12.0,
+   "words": [
+    {
+     "start": 1.08,
+     "end": 1.52,
+     "word": "I"
+    },
+    {
+     "start": 1.52,
+     "end": 1.56,
+     "word": "don't"
+    },
+    {
+     "start": 1.56,
+     "end": 1.66,
+     "word": "know."
+    },
+    {
+     "start": 1.76,
+     "end": 1.86,
+     "word": "I'm"
+    },
+    {
+     "start": 1.86,
+     "end": 1.98,
+     "word": "not"
+    },
+    {
+     "start": 1.98,
+     "end": 2.38,
+     "word": "grappling."
+    },
+    {
+     "start": 4.76,
+     "end": 5.2,
+     "word": "I'm"
+    },
+    {
+     "start": 5.2,
+     "end": 5.3,
+     "word": "a"
+    },
+    {
+     "start": 5.3,
+     "end": 5.66,
+     "word": "wizard,"
+    },
+    {
+     "start": 5.9,
+     "end": 6.12,
+     "word": "Patty."
+    },
+    {
+     "start": 7.12,
+     "end": 7.56,
+     "word": "Patty,"
+    },
+    {
+     "start": 7.98,
+     "end": 8.12,
+     "word": "you're"
+    },
+    {
+     "start": 8.12,
+     "end": 8.42,
+     "word": "dead."
+    },
+    {
+     "start": 13.38,
+     "end": 13.82,
+     "word": "Are"
+    },
+    {
+     "start": 13.82,
+     "end": 14.0,
+     "word": "you"
+    },
+    {
+     "start": 14.0,
+     "end": 14.32,
+     "word": "real?"
+    },
+    {
+     "start": 15.62,
+     "end": 16.06,
+     "word": "No."
+    },
+    {
+     "start": 17.32,
+     "end": 17.76,
+     "word": "No."
+    },
+    {
+     "start": 18.86,
+     "end": 19.3,
+     "word": "My"
+    },
+    {
+     "start": 19.3,
+     "end": 20.02,
+     "word": "name's"
+    },
+    {
+     "start": 20.02,
+     "end": 20.12,
+     "word": "Pat."
+    },
+    {
+     "start": 26.4,
+     "end": 26.78,
+     "word": "We"
+    },
+    {
+     "start": 26.78,
+     "end": 27.0,
+     "word": "on,"
+    },
+    {
+     "start": 27.16,
+     "end": 27.3,
+     "word": "go,"
+    },
+    {
+     "start": 27.66,
+     "end": 27.72,
+     "word": "we"
+    },
+    {
+     "start": 27.72,
+     "end": 27.94,
+     "word": "on,"
+    },
+    {
+     "start": 28.04,
+     "end": 28.18,
+     "word": "go."
+    },
+    {
+     "start": 28.36,
+     "end": 28.5,
+     "word": "Okay."
+    },
+    {
+     "start": 29.0,
+     "end": 29.44,
+     "word": "You"
+    },
+    {
+     "start": 29.44,
+     "end": 29.52,
+     "word": "know"
+    },
+    {
+     "start": 29.52,
+     "end": 29.6,
+     "word": "what?"
+    },
+    {
+     "start": 29.66,
+     "end": 29.72,
+     "word": "Let"
+    },
+    {
+     "start": 29.72,
+     "end": 29.78,
+     "word": "me"
+    },
+    {
+     "start": 29.78,
+     "end": 29.88,
+     "word": "do"
+    },
+    {
+     "start": 29.88,
+     "end": 29.98,
+     "word": "a"
+    },
+    {
+     "start": 29.98,
+     "end": 29.98,
+     "word": "new..."
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.17,
+    "w": 0.22,
+    "h": 0.44
+   },
+   "cropX": 0.5,
+   "say": "Nick is a wizard now.",
+   "subscribe": true
+  },
+  {
+   "rank": 3,
+   "label": "Adapt 🔥",
+   "note": "chug splash clutch",
+   "streamer": "Adapt",
+   "clipUrl": "https://www.twitch.tv/adapt/clip/BlazingLittleAlpacaRedCoat-Q9T_TswXGZ0Ro_aV",
+   "start": 0.0,
+   "end": 13.5,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.28,
+     "word": "We"
+    },
+    {
+     "start": 0.28,
+     "end": 0.94,
+     "word": "see"
+    },
+    {
+     "start": 0.94,
+     "end": 1.38,
+     "word": "oh"
+    },
+    {
+     "start": 1.38,
+     "end": 1.74,
+     "word": "no,"
+    },
+    {
+     "start": 1.74,
+     "end": 2.6,
+     "word": "I"
+    },
+    {
+     "start": 2.6,
+     "end": 3.04,
+     "word": "need"
+    },
+    {
+     "start": 3.04,
+     "end": 3.2,
+     "word": "that"
+    },
+    {
+     "start": 3.2,
+     "end": 3.38,
+     "word": "chug"
+    },
+    {
+     "start": 3.38,
+     "end": 3.62,
+     "word": "splash."
+    },
+    {
+     "start": 4.68,
+     "end": 4.68,
+     "word": "Yeah"
+    },
+    {
+     "start": 8.12,
+     "end": 9.0,
+     "word": "Hell"
+    },
+    {
+     "start": 9.0,
+     "end": 9.88,
+     "word": "yeah"
+    },
+    {
+     "start": 9.88,
+     "end": 11.24,
+     "word": "Ready"
+    },
+    {
+     "start": 11.24,
+     "end": 12.0,
+     "word": "ready"
+    },
+    {
+     "start": 12.0,
+     "end": 12.2,
+     "word": "watch"
+    },
+    {
+     "start": 12.2,
+     "end": 12.4,
+     "word": "it's"
+    },
+    {
+     "start": 12.4,
+     "end": 12.5,
+     "word": "ready"
+    },
+    {
+     "start": 12.5,
+     "end": 12.88,
+     "word": "back"
+    },
+    {
+     "start": 12.88,
+     "end": 13.5,
+     "word": "with"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.4,
+   "say": "Adapt needed that chug splash."
+  }
+ ]
+}

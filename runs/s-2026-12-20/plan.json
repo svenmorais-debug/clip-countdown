@@ -1,0 +1,752 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "JOE BART'S ",
+    "white"
+   ],
+   [
+    "WORST",
+    "green"
+   ]
+  ],
+  [
+   [
+    "LUCK ",
+    "red"
+   ],
+   [
+    "THIS WEEK",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "Joe Bart 🚗",
+   "note": "brand new car...",
+   "streamer": "Joe_Bartolozzi",
+   "clipUrl": "https://www.twitch.tv/joe_bartolozzi/clip/LongProudBeefWOOP-UTRRY1HrSeSENWAe",
+   "start": 8.0,
+   "end": 21.0,
+   "words": [
+    {
+     "start": 2.16,
+     "end": 2.6,
+     "word": "I"
+    },
+    {
+     "start": 2.6,
+     "end": 2.86,
+     "word": "like"
+    },
+    {
+     "start": 2.86,
+     "end": 2.96,
+     "word": "it"
+    },
+    {
+     "start": 2.96,
+     "end": 3.12,
+     "word": "fuck"
+    },
+    {
+     "start": 3.12,
+     "end": 3.3,
+     "word": "with"
+    },
+    {
+     "start": 3.3,
+     "end": 3.76,
+     "word": "us"
+    },
+    {
+     "start": 7.44,
+     "end": 7.98,
+     "word": "Simple's"
+    },
+    {
+     "start": 7.98,
+     "end": 8.52,
+     "word": "did"
+    },
+    {
+     "start": 8.52,
+     "end": 8.62,
+     "word": "I"
+    },
+    {
+     "start": 8.62,
+     "end": 8.72,
+     "word": "get"
+    },
+    {
+     "start": 8.72,
+     "end": 8.84,
+     "word": "the"
+    },
+    {
+     "start": 8.84,
+     "end": 9.0,
+     "word": "wheel"
+    },
+    {
+     "start": 9.0,
+     "end": 9.86,
+     "word": "can't"
+    },
+    {
+     "start": 9.86,
+     "end": 9.98,
+     "word": "I"
+    },
+    {
+     "start": 9.98,
+     "end": 10.16,
+     "word": "think"
+    },
+    {
+     "start": 10.16,
+     "end": 10.43,
+     "word": "I"
+    },
+    {
+     "start": 10.88,
+     "end": 11.24,
+     "word": "Oh,"
+    },
+    {
+     "start": 13.68,
+     "end": 13.96,
+     "word": "there's"
+    },
+    {
+     "start": 13.96,
+     "end": 14.08,
+     "word": "no"
+    },
+    {
+     "start": 14.08,
+     "end": 14.36,
+     "word": "hidden"
+    },
+    {
+     "start": 14.36,
+     "end": 14.68,
+     "word": "run"
+    },
+    {
+     "start": 14.68,
+     "end": 15.0,
+     "word": "there's"
+    },
+    {
+     "start": 15.0,
+     "end": 15.12,
+     "word": "no"
+    },
+    {
+     "start": 15.12,
+     "end": 15.34,
+     "word": "hidden"
+    },
+    {
+     "start": 15.34,
+     "end": 15.64,
+     "word": "run."
+    },
+    {
+     "start": 15.64,
+     "end": 15.96,
+     "word": "There's"
+    },
+    {
+     "start": 15.96,
+     "end": 16.08,
+     "word": "no"
+    },
+    {
+     "start": 16.08,
+     "end": 16.32,
+     "word": "hidden"
+    },
+    {
+     "start": 16.32,
+     "end": 16.66,
+     "word": "run"
+    }
+   ],
+   "facecam": {
+    "x": 0.745,
+    "y": 0.445,
+    "w": 0.195,
+    "h": 0.235
+   },
+   "cropX": 0.5,
+   "say": "Joe just bought this car."
+  },
+  {
+   "rank": 2,
+   "label": "Joe Bart 📺",
+   "note": "the stream glitched AGAIN",
+   "streamer": "Joe_Bartolozzi",
+   "clipUrl": "https://www.twitch.tv/joe_bartolozzi/clip/SwissPiercingGalagoCoolCat-SC4y7fZ4JQDC2nh_",
+   "start": 12.5,
+   "end": 24.2,
+   "words": [
+    {
+     "start": 0.21,
+     "end": 0.73,
+     "word": "Sorry,"
+    },
+    {
+     "start": 0.81,
+     "end": 0.91,
+     "word": "I'm"
+    },
+    {
+     "start": 0.91,
+     "end": 0.99,
+     "word": "not"
+    },
+    {
+     "start": 0.99,
+     "end": 1.31,
+     "word": "streaming"
+    },
+    {
+     "start": 1.31,
+     "end": 1.47,
+     "word": "on"
+    },
+    {
+     "start": 1.47,
+     "end": 1.77,
+     "word": "fucking"
+    },
+    {
+     "start": 1.77,
+     "end": 2.11,
+     "word": "Christmas"
+    },
+    {
+     "start": 2.11,
+     "end": 2.49,
+     "word": "buddy."
+    },
+    {
+     "start": 2.65,
+     "end": 3.05,
+     "word": "What"
+    },
+    {
+     "start": 13.61,
+     "end": 14.71,
+     "word": "the"
+    },
+    {
+     "start": 14.71,
+     "end": 14.89,
+     "word": "fuck"
+    },
+    {
+     "start": 14.89,
+     "end": 15.05,
+     "word": "just"
+    },
+    {
+     "start": 15.05,
+     "end": 15.45,
+     "word": "happened?"
+    },
+    {
+     "start": 21.91,
+     "end": 22.39,
+     "word": "Oh"
+    },
+    {
+     "start": 22.39,
+     "end": 22.53,
+     "word": "hell"
+    },
+    {
+     "start": 22.53,
+     "end": 22.89,
+     "word": "now."
+    },
+    {
+     "start": 23.03,
+     "end": 23.63,
+     "word": "It's"
+    },
+    {
+     "start": 23.63,
+     "end": 23.89,
+     "word": "happening"
+    },
+    {
+     "start": 23.89,
+     "end": 24.15,
+     "word": "again"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "His stream did this again.",
+   "subscribe": true
+  },
+  {
+   "rank": 3,
+   "label": "Joe Bart 😤",
+   "note": "60 hours for this",
+   "streamer": "Joe_Bartolozzi",
+   "clipUrl": "https://www.twitch.tv/joe_bartolozzi/clip/FitAverageTortoisePermaSmug-3e-hUxw7LjkeqFBt",
+   "start": 2.8,
+   "end": 14.7,
+   "words": [
+    {
+     "start": 2.77,
+     "end": 3.09,
+     "word": "I'm"
+    },
+    {
+     "start": 3.09,
+     "end": 3.41,
+     "word": "I'm"
+    },
+    {
+     "start": 3.41,
+     "end": 3.51,
+     "word": "oh"
+    },
+    {
+     "start": 3.51,
+     "end": 3.73,
+     "word": "my"
+    },
+    {
+     "start": 3.73,
+     "end": 3.87,
+     "word": "god"
+    },
+    {
+     "start": 3.87,
+     "end": 4.01,
+     "word": "you"
+    },
+    {
+     "start": 4.01,
+     "end": 4.15,
+     "word": "gotta"
+    },
+    {
+     "start": 4.15,
+     "end": 4.27,
+     "word": "give"
+    },
+    {
+     "start": 4.27,
+     "end": 4.37,
+     "word": "me"
+    },
+    {
+     "start": 4.37,
+     "end": 4.43,
+     "word": "a"
+    },
+    {
+     "start": 4.43,
+     "end": 4.53,
+     "word": "minute"
+    },
+    {
+     "start": 4.53,
+     "end": 4.73,
+     "word": "guys."
+    },
+    {
+     "start": 4.75,
+     "end": 4.93,
+     "word": "I'm"
+    },
+    {
+     "start": 4.93,
+     "end": 5.07,
+     "word": "sorry."
+    },
+    {
+     "start": 5.21,
+     "end": 5.31,
+     "word": "I'm"
+    },
+    {
+     "start": 5.31,
+     "end": 5.43,
+     "word": "gonna"
+    },
+    {
+     "start": 5.43,
+     "end": 5.55,
+     "word": "go"
+    },
+    {
+     "start": 5.55,
+     "end": 5.71,
+     "word": "pee"
+    },
+    {
+     "start": 5.71,
+     "end": 5.83,
+     "word": "and"
+    },
+    {
+     "start": 5.83,
+     "end": 5.99,
+     "word": "handle"
+    },
+    {
+     "start": 5.99,
+     "end": 6.15,
+     "word": "this"
+    },
+    {
+     "start": 6.15,
+     "end": 6.39,
+     "word": "I'm"
+    },
+    {
+     "start": 6.39,
+     "end": 6.47,
+     "word": "gonna"
+    },
+    {
+     "start": 6.47,
+     "end": 6.57,
+     "word": "go"
+    },
+    {
+     "start": 6.57,
+     "end": 6.73,
+     "word": "pee"
+    },
+    {
+     "start": 6.73,
+     "end": 6.87,
+     "word": "and"
+    },
+    {
+     "start": 6.87,
+     "end": 7.05,
+     "word": "handle"
+    },
+    {
+     "start": 7.05,
+     "end": 7.21,
+     "word": "this."
+    },
+    {
+     "start": 7.23,
+     "end": 7.39,
+     "word": "I'm"
+    },
+    {
+     "start": 7.39,
+     "end": 7.43,
+     "word": "gonna"
+    },
+    {
+     "start": 7.43,
+     "end": 7.55,
+     "word": "go"
+    },
+    {
+     "start": 7.55,
+     "end": 7.73,
+     "word": "pee"
+    },
+    {
+     "start": 7.73,
+     "end": 7.85,
+     "word": "and"
+    },
+    {
+     "start": 7.85,
+     "end": 8.07,
+     "word": "handle"
+    },
+    {
+     "start": 8.07,
+     "end": 8.23,
+     "word": "this"
+    },
+    {
+     "start": 8.23,
+     "end": 8.39,
+     "word": "and"
+    },
+    {
+     "start": 8.39,
+     "end": 8.43,
+     "word": "I'm"
+    },
+    {
+     "start": 8.43,
+     "end": 8.59,
+     "word": "not"
+    },
+    {
+     "start": 8.59,
+     "end": 8.71,
+     "word": "gonna"
+    },
+    {
+     "start": 8.71,
+     "end": 8.97,
+     "word": "fucking"
+    },
+    {
+     "start": 8.97,
+     "end": 9.21,
+     "word": "crash"
+    },
+    {
+     "start": 9.21,
+     "end": 9.47,
+     "word": "out"
+    },
+    {
+     "start": 9.47,
+     "end": 9.77,
+     "word": "Cuz"
+    },
+    {
+     "start": 9.77,
+     "end": 9.91,
+     "word": "we're"
+    },
+    {
+     "start": 9.91,
+     "end": 9.97,
+     "word": "in"
+    },
+    {
+     "start": 9.97,
+     "end": 10.05,
+     "word": "the"
+    },
+    {
+     "start": 10.05,
+     "end": 10.25,
+     "word": "last"
+    },
+    {
+     "start": 10.25,
+     "end": 10.61,
+     "word": "goddamn"
+    },
+    {
+     "start": 10.61,
+     "end": 10.93,
+     "word": "mission"
+    },
+    {
+     "start": 10.93,
+     "end": 11.05,
+     "word": "of"
+    },
+    {
+     "start": 11.05,
+     "end": 11.17,
+     "word": "this"
+    },
+    {
+     "start": 11.17,
+     "end": 11.49,
+     "word": "fucking"
+    },
+    {
+     "start": 11.49,
+     "end": 11.93,
+     "word": "game"
+    },
+    {
+     "start": 11.93,
+     "end": 12.31,
+     "word": "that"
+    },
+    {
+     "start": 12.31,
+     "end": 12.43,
+     "word": "is"
+    },
+    {
+     "start": 12.43,
+     "end": 12.59,
+     "word": "spread"
+    },
+    {
+     "start": 12.59,
+     "end": 13.11,
+     "word": "60"
+    },
+    {
+     "start": 13.11,
+     "end": 13.55,
+     "word": "hours"
+    },
+    {
+     "start": 13.55,
+     "end": 13.93,
+     "word": "on"
+    },
+    {
+     "start": 13.93,
+     "end": 14.39,
+     "word": "and"
+    },
+    {
+     "start": 14.39,
+     "end": 14.53,
+     "word": "they're"
+    },
+    {
+     "start": 14.53,
+     "end": 14.73,
+     "word": "going"
+    },
+    {
+     "start": 14.73,
+     "end": 14.91,
+     "word": "We"
+    },
+    {
+     "start": 14.91,
+     "end": 15.05,
+     "word": "need"
+    },
+    {
+     "start": 15.05,
+     "end": 15.17,
+     "word": "a"
+    },
+    {
+     "start": 15.17,
+     "end": 15.79,
+     "word": "concept"
+    },
+    {
+     "start": 15.79,
+     "end": 16.57,
+     "word": "we"
+    },
+    {
+     "start": 16.57,
+     "end": 16.73,
+     "word": "need"
+    },
+    {
+     "start": 16.73,
+     "end": 16.85,
+     "word": "a"
+    },
+    {
+     "start": 16.85,
+     "end": 17.57,
+     "word": "concept"
+    },
+    {
+     "start": 17.57,
+     "end": 18.43,
+     "word": "show"
+    },
+    {
+     "start": 18.43,
+     "end": 18.65,
+     "word": "the"
+    },
+    {
+     "start": 18.65,
+     "end": 19.33,
+     "word": "concept"
+    },
+    {
+     "start": 19.33,
+     "end": 20.11,
+     "word": "show"
+    },
+    {
+     "start": 20.11,
+     "end": 20.57,
+     "word": "for"
+    },
+    {
+     "start": 20.57,
+     "end": 20.93,
+     "word": "up"
+    },
+    {
+     "start": 20.93,
+     "end": 21.09,
+     "word": "your"
+    },
+    {
+     "start": 21.09,
+     "end": 21.53,
+     "word": "ass"
+    },
+    {
+     "start": 21.53,
+     "end": 21.89,
+     "word": "that"
+    },
+    {
+     "start": 21.89,
+     "end": 22.09,
+     "word": "my"
+    },
+    {
+     "start": 22.09,
+     "end": 22.43,
+     "word": "fist"
+    },
+    {
+     "start": 22.43,
+     "end": 22.71,
+     "word": "comes"
+    },
+    {
+     "start": 22.71,
+     "end": 22.95,
+     "word": "out"
+    },
+    {
+     "start": 22.95,
+     "end": 23.03,
+     "word": "of"
+    },
+    {
+     "start": 23.03,
+     "end": 23.13,
+     "word": "your"
+    },
+    {
+     "start": 23.13,
+     "end": 23.43,
+     "word": "mouth"
+    },
+    {
+     "start": 23.43,
+     "end": 24.31,
+     "word": "fuck"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Joe needs a minute."
+  }
+ ]
+}
