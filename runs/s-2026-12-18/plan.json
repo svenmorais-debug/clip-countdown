@@ -165,7 +165,8 @@
    ],
    "facecam": null,
    "cropX": 0.5,
-   "say": "Does this door feel haunted?"
+   "say": "Does this door feel haunted?",
+   "cropBottom": 0.13
   },
   {
    "rank": 3,
@@ -288,8 +289,8 @@
    "note": "\"is Pdy down?\"",
    "streamer": "TheBurntPeanut",
    "clipUrl": "https://www.twitch.tv/theburntpeanut/clip/FineLachrymoseStapleMingLee-zZ1e8cxUV9ftTKWL",
-   "start": 15.5,
-   "end": 27.2,
+   "start": 12.5,
+   "end": 21.5,
    "words": [
     {
      "start": 0.0,
@@ -838,7 +839,8 @@
    ],
    "facecam": null,
    "cropX": 0.5,
-   "say": "Number one. The doll opened its eyes."
+   "say": "Number one. The doll opened its eyes.",
+   "cropBottom": 0.13
   }
  ]
 }
