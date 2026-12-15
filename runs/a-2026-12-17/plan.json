@@ -397,7 +397,8 @@
     "h": 0.44
    },
    "cropX": 0.5,
-   "say": "Nick timed the whole squad."
+   "say": "Nick timed the whole squad.",
+   "vocalsOnly": true
   },
   {
    "rank": 2,
@@ -532,7 +533,8 @@
    },
    "cropX": 0.5,
    "say": "Perfect timing.",
-   "subscribe": true
+   "subscribe": true,
+   "vocalsOnly": true
   }
  ]
 }
