@@ -971,7 +971,8 @@
     "h": 0.38
    },
    "cropX": 0.5,
-   "say": "Then he went on a chess podcast."
+   "say": "Then he went on a chess podcast.",
+   "cropBottom": 0.12
   },
   {
    "rank": 4,
