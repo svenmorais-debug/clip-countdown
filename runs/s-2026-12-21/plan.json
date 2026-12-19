@@ -1,0 +1,428 @@
+{
+ "style": "peak",
+ "title": [
+  [
+   [
+    "RANKING ",
+    "green"
+   ],
+   [
+    "THE CRAZIEST",
+    "white"
+   ]
+  ],
+  [
+   [
+    "CORE MOMENTS ",
+    "red"
+   ],
+   [
+    "THIS WEEK",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 5,
+   "label": "aura walk 🕶️",
+   "note": "Jason entered the building",
+   "streamer": "jasontheween",
+   "clipUrl": "https://www.twitch.tv/jasontheween/clip/TentativeSuspiciousWormMikeHogu-JfFHLU348lh_6A2C",
+   "start": 0.0,
+   "end": 8.1,
+   "words": [],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Number five. Jason has aura.",
+   "vocalsOnly": true
+  },
+  {
+   "rank": 4,
+   "label": "Marlon loses aura 🏀",
+   "note": "\"no no no no\"",
+   "streamer": "Marlon",
+   "clipUrl": "https://www.twitch.tv/marlon/clip/GlutenFreeDignifiedMacaroniRalpherZ-TGrfO8a9XimaV4Xd",
+   "start": 0.0,
+   "end": 8.0,
+   "words": [
+    {
+     "start": 4.3,
+     "end": 4.7,
+     "word": "No,"
+    },
+    {
+     "start": 4.7,
+     "end": 4.9,
+     "word": "no,"
+    },
+    {
+     "start": 5.12,
+     "end": 5.28,
+     "word": "no"
+    },
+    {
+     "start": 5.28,
+     "end": 5.46,
+     "word": "no"
+    },
+    {
+     "start": 5.46,
+     "end": 5.72,
+     "word": "no"
+    },
+    {
+     "start": 5.72,
+     "end": 5.72,
+     "word": "no"
+    },
+    {
+     "start": 5.72,
+     "end": 5.92,
+     "word": "no"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Marlon lost all his aura.",
+   "brighten": 0.08,
+   "vocalsOnly": true
+  },
+  {
+   "rank": 3,
+   "label": "floor workout? 🤸",
+   "note": "\"wow, great sweatpants\"",
+   "streamer": "stableronaldo",
+   "clipUrl": "https://www.twitch.tv/stableronaldo/clip/LittleOriginalPicklesDxAbomb-iauiBKr-ESMhlSBH",
+   "start": 10.0,
+   "end": 19.0,
+   "words": [
+    {
+     "start": 0.27,
+     "end": 0.65,
+     "word": "All"
+    },
+    {
+     "start": 0.65,
+     "end": 1.09,
+     "word": "right,"
+    },
+    {
+     "start": 1.09,
+     "end": 1.81,
+     "word": "stay"
+    },
+    {
+     "start": 1.81,
+     "end": 1.97,
+     "word": "like"
+    },
+    {
+     "start": 1.97,
+     "end": 2.15,
+     "word": "that."
+    },
+    {
+     "start": 2.17,
+     "end": 2.33,
+     "word": "I'm"
+    },
+    {
+     "start": 2.33,
+     "end": 2.33,
+     "word": "gonna"
+    },
+    {
+     "start": 2.33,
+     "end": 2.79,
+     "word": "guide"
+    },
+    {
+     "start": 2.79,
+     "end": 3.09,
+     "word": "you."
+    },
+    {
+     "start": 3.21,
+     "end": 3.25,
+     "word": "Yeah"
+    },
+    {
+     "start": 7.19,
+     "end": 7.57,
+     "word": "What?"
+    },
+    {
+     "start": 8.79,
+     "end": 9.17,
+     "word": "Two."
+    },
+    {
+     "start": 9.41,
+     "end": 9.57,
+     "word": "Yeah,"
+    },
+    {
+     "start": 9.61,
+     "end": 10.25,
+     "word": "we're"
+    },
+    {
+     "start": 10.25,
+     "end": 10.41,
+     "word": "going"
+    },
+    {
+     "start": 10.41,
+     "end": 10.55,
+     "word": "on"
+    },
+    {
+     "start": 10.55,
+     "end": 10.73,
+     "word": "game"
+    },
+    {
+     "start": 10.73,
+     "end": 11.39,
+     "word": "two."
+    },
+    {
+     "start": 12.13,
+     "end": 12.51,
+     "word": "Okay."
+    },
+    {
+     "start": 13.21,
+     "end": 13.59,
+     "word": "Nice"
+    },
+    {
+     "start": 13.59,
+     "end": 13.69,
+     "word": "and"
+    },
+    {
+     "start": 13.69,
+     "end": 13.87,
+     "word": "soft,"
+    },
+    {
+     "start": 13.93,
+     "end": 14.11,
+     "word": "soft."
+    },
+    {
+     "start": 14.63,
+     "end": 14.83,
+     "word": "Nice."
+    },
+    {
+     "start": 15.21,
+     "end": 15.39,
+     "word": "Great"
+    },
+    {
+     "start": 15.39,
+     "end": 15.63,
+     "word": "job."
+    },
+    {
+     "start": 15.85,
+     "end": 16.03,
+     "word": "Wow."
+    },
+    {
+     "start": 16.15,
+     "end": 16.31,
+     "word": "Grace,"
+    },
+    {
+     "start": 16.35,
+     "end": 16.41,
+     "word": "what"
+    },
+    {
+     "start": 16.41,
+     "end": 16.59,
+     "word": "pants"
+    },
+    {
+     "start": 16.59,
+     "end": 16.67,
+     "word": "are"
+    },
+    {
+     "start": 16.67,
+     "end": 16.91,
+     "word": "really"
+    },
+    {
+     "start": 16.91,
+     "end": 17.09,
+     "word": "hitting"
+    },
+    {
+     "start": 17.09,
+     "end": 17.29,
+     "word": "Marlon"
+    },
+    {
+     "start": 17.29,
+     "end": 17.41,
+     "word": "right"
+    },
+    {
+     "start": 17.41,
+     "end": 17.57,
+     "word": "now?"
+    },
+    {
+     "start": 17.77,
+     "end": 17.89,
+     "word": "What"
+    },
+    {
+     "start": 17.89,
+     "end": 18.13,
+     "word": "do"
+    },
+    {
+     "start": 18.13,
+     "end": 19.29,
+     "word": "I"
+    },
+    {
+     "start": 19.29,
+     "end": 19.49,
+     "word": "do?"
+    },
+    {
+     "start": 20.19,
+     "end": 20.57,
+     "word": "Nice."
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Ron is coaching now.",
+   "subscribe": true,
+   "vocalsOnly": true
+  },
+  {
+   "rank": 2,
+   "label": "Silky wipes out 🏂",
+   "note": "the camera flipped",
+   "streamer": "Silky",
+   "clipUrl": "https://www.twitch.tv/silky/clip/ThankfulVastMushroomSpicyBoy-8P5Lw5iuvYxLBUpB",
+   "start": 8.0,
+   "end": 18.0,
+   "words": [],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Silky versus the mountain.",
+   "vocalsOnly": true
+  },
+  {
+   "rank": 1,
+   "label": "Adapt hits the floor 💀",
+   "note": "\"oh my god in heaven\"",
+   "streamer": "Adapt",
+   "clipUrl": "https://www.twitch.tv/adapt/clip/BlightedBlushingPresidentMrDestructoid-Z7TBy-Gl0Vnxrn46",
+   "start": 0.0,
+   "end": 10.0,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.38,
+     "word": "game."
+    },
+    {
+     "start": 0.38,
+     "end": 0.7,
+     "word": "Meanwhile,"
+    },
+    {
+     "start": 0.74,
+     "end": 1.08,
+     "word": "adapt."
+    },
+    {
+     "start": 1.28,
+     "end": 1.44,
+     "word": "Take"
+    },
+    {
+     "start": 1.44,
+     "end": 1.58,
+     "word": "it"
+    },
+    {
+     "start": 1.58,
+     "end": 1.94,
+     "word": "in."
+    },
+    {
+     "start": 2.04,
+     "end": 2.42,
+     "word": "Oh"
+    },
+    {
+     "start": 2.42,
+     "end": 2.88,
+     "word": "my"
+    },
+    {
+     "start": 2.88,
+     "end": 3.6,
+     "word": "god"
+    },
+    {
+     "start": 3.6,
+     "end": 4.0,
+     "word": "in"
+    },
+    {
+     "start": 4.0,
+     "end": 4.46,
+     "word": "heaven."
+    },
+    {
+     "start": 4.98,
+     "end": 5.68,
+     "word": "What"
+    },
+    {
+     "start": 5.68,
+     "end": 5.88,
+     "word": "a"
+    },
+    {
+     "start": 5.88,
+     "end": 6.3,
+     "word": "thought."
+    },
+    {
+     "start": 6.46,
+     "end": 6.76,
+     "word": "Watch"
+    },
+    {
+     "start": 6.76,
+     "end": 7.28,
+     "word": "out"
+    },
+    {
+     "start": 7.28,
+     "end": 7.88,
+     "word": "below."
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Number one. Adapt went down.",
+   "vocalsOnly": true
+  }
+ ]
+}

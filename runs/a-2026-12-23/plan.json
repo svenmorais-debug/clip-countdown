@@ -1,0 +1,580 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "MARLON ",
+    "white"
+   ],
+   [
+    "ALMOST ",
+    "green"
+   ]
+  ],
+  [
+   [
+    "CRASHED ",
+    "red"
+   ],
+   [
+    "THE PLANE",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "Marlon ✈️",
+   "note": "a \"quick lesson\" on stalling",
+   "streamer": "Marlon",
+   "clipUrl": "https://www.twitch.tv/marlon/clip/DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5",
+   "start": 7.5,
+   "end": 36.0,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.3,
+     "word": "Right"
+    },
+    {
+     "start": 0.3,
+     "end": 0.54,
+     "word": "now"
+    },
+    {
+     "start": 0.54,
+     "end": 0.72,
+     "word": "we're"
+    },
+    {
+     "start": 0.72,
+     "end": 0.94,
+     "word": "dropping"
+    },
+    {
+     "start": 0.94,
+     "end": 1.36,
+     "word": "hello,"
+    },
+    {
+     "start": 1.36,
+     "end": 1.46,
+     "word": "we're"
+    },
+    {
+     "start": 1.46,
+     "end": 1.7,
+     "word": "dropping"
+    },
+    {
+     "start": 1.7,
+     "end": 2.0,
+     "word": "hello,"
+    },
+    {
+     "start": 2.12,
+     "end": 2.24,
+     "word": "you're"
+    },
+    {
+     "start": 2.24,
+     "end": 2.26,
+     "word": "gonna"
+    },
+    {
+     "start": 2.26,
+     "end": 2.56,
+     "word": "stall"
+    },
+    {
+     "start": 2.56,
+     "end": 2.72,
+     "word": "us,"
+    },
+    {
+     "start": 2.74,
+     "end": 2.8,
+     "word": "you're"
+    },
+    {
+     "start": 2.8,
+     "end": 2.9,
+     "word": "gonna"
+    },
+    {
+     "start": 2.9,
+     "end": 3.14,
+     "word": "stall"
+    },
+    {
+     "start": 3.14,
+     "end": 3.34,
+     "word": "us,"
+    },
+    {
+     "start": 3.36,
+     "end": 3.44,
+     "word": "we"
+    },
+    {
+     "start": 3.44,
+     "end": 3.62,
+     "word": "gotta"
+    },
+    {
+     "start": 3.62,
+     "end": 5.92,
+     "word": "pay"
+    },
+    {
+     "start": 5.92,
+     "end": 6.14,
+     "word": "attention"
+    },
+    {
+     "start": 6.14,
+     "end": 6.36,
+     "word": "to"
+    },
+    {
+     "start": 6.36,
+     "end": 6.42,
+     "word": "the"
+    },
+    {
+     "start": 6.42,
+     "end": 6.8,
+     "word": "airspeed."
+    },
+    {
+     "start": 7.88,
+     "end": 8.32,
+     "word": "So,"
+    },
+    {
+     "start": 8.42,
+     "end": 8.58,
+     "word": "let"
+    },
+    {
+     "start": 8.58,
+     "end": 8.72,
+     "word": "me"
+    },
+    {
+     "start": 8.72,
+     "end": 8.84,
+     "word": "teach"
+    },
+    {
+     "start": 8.84,
+     "end": 9.0,
+     "word": "you"
+    },
+    {
+     "start": 9.0,
+     "end": 9.1,
+     "word": "a"
+    },
+    {
+     "start": 9.1,
+     "end": 9.2,
+     "word": "quick"
+    },
+    {
+     "start": 9.2,
+     "end": 9.48,
+     "word": "lesson,"
+    },
+    {
+     "start": 9.6,
+     "end": 9.72,
+     "word": "right?"
+    },
+    {
+     "start": 10.36,
+     "end": 10.46,
+     "word": "So,"
+    },
+    {
+     "start": 10.6,
+     "end": 10.74,
+     "word": "if"
+    },
+    {
+     "start": 10.74,
+     "end": 10.92,
+     "word": "we"
+    },
+    {
+     "start": 10.92,
+     "end": 11.6,
+     "word": "push"
+    },
+    {
+     "start": 11.6,
+     "end": 11.84,
+     "word": "all"
+    },
+    {
+     "start": 11.84,
+     "end": 11.94,
+     "word": "the"
+    },
+    {
+     "start": 11.94,
+     "end": 12.08,
+     "word": "way"
+    },
+    {
+     "start": 12.08,
+     "end": 12.32,
+     "word": "up,"
+    },
+    {
+     "start": 12.64,
+     "end": 12.82,
+     "word": "right?"
+    },
+    {
+     "start": 13.04,
+     "end": 13.16,
+     "word": "Yeah."
+    },
+    {
+     "start": 13.56,
+     "end": 13.94,
+     "word": "You"
+    },
+    {
+     "start": 13.94,
+     "end": 14.08,
+     "word": "see"
+    },
+    {
+     "start": 14.08,
+     "end": 14.22,
+     "word": "how"
+    },
+    {
+     "start": 14.22,
+     "end": 14.38,
+     "word": "our"
+    },
+    {
+     "start": 14.38,
+     "end": 14.74,
+     "word": "airspeed"
+    },
+    {
+     "start": 14.74,
+     "end": 14.96,
+     "word": "just"
+    },
+    {
+     "start": 14.96,
+     "end": 15.28,
+     "word": "drops,"
+    },
+    {
+     "start": 15.62,
+     "end": 15.78,
+     "word": "drops,"
+    },
+    {
+     "start": 15.78,
+     "end": 16.3,
+     "word": "drops,"
+    },
+    {
+     "start": 16.8,
+     "end": 16.98,
+     "word": "right?"
+    },
+    {
+     "start": 18.1,
+     "end": 18.36,
+     "word": "And"
+    },
+    {
+     "start": 18.36,
+     "end": 18.7,
+     "word": "if"
+    },
+    {
+     "start": 18.7,
+     "end": 18.9,
+     "word": "we"
+    },
+    {
+     "start": 18.9,
+     "end": 19.56,
+     "word": "push"
+    },
+    {
+     "start": 19.56,
+     "end": 20.36,
+     "word": "down..."
+    },
+    {
+     "start": 21.72,
+     "end": 22.16,
+     "word": "Oh"
+    },
+    {
+     "start": 22.16,
+     "end": 22.6,
+     "word": "my"
+    },
+    {
+     "start": 22.6,
+     "end": 23.08,
+     "word": "god!"
+    },
+    {
+     "start": 23.82,
+     "end": 23.94,
+     "word": "Our"
+    },
+    {
+     "start": 23.94,
+     "end": 24.4,
+     "word": "airspeed"
+    },
+    {
+     "start": 24.4,
+     "end": 24.88,
+     "word": "obviously..."
+    },
+    {
+     "start": 24.88,
+     "end": 25.3,
+     "word": "Oh"
+    },
+    {
+     "start": 25.3,
+     "end": 25.7,
+     "word": "my"
+    },
+    {
+     "start": 25.7,
+     "end": 26.34,
+     "word": "god!"
+    },
+    {
+     "start": 26.5,
+     "end": 26.6,
+     "word": "Our"
+    },
+    {
+     "start": 26.6,
+     "end": 26.98,
+     "word": "airspeed"
+    },
+    {
+     "start": 26.98,
+     "end": 27.34,
+     "word": "obviously"
+    },
+    {
+     "start": 27.34,
+     "end": 28.08,
+     "word": "increases."
+    },
+    {
+     "start": 28.9,
+     "end": 29.26,
+     "word": "Holy"
+    },
+    {
+     "start": 29.26,
+     "end": 29.62,
+     "word": "fuck!"
+    },
+    {
+     "start": 29.76,
+     "end": 30.06,
+     "word": "I"
+    },
+    {
+     "start": 30.06,
+     "end": 30.16,
+     "word": "just"
+    },
+    {
+     "start": 30.16,
+     "end": 30.26,
+     "word": "want"
+    },
+    {
+     "start": 30.26,
+     "end": 30.34,
+     "word": "to"
+    },
+    {
+     "start": 30.34,
+     "end": 30.48,
+     "word": "teach"
+    },
+    {
+     "start": 30.48,
+     "end": 30.6,
+     "word": "you"
+    },
+    {
+     "start": 30.6,
+     "end": 30.7,
+     "word": "that"
+    },
+    {
+     "start": 30.7,
+     "end": 30.96,
+     "word": "lesson,"
+    },
+    {
+     "start": 31.14,
+     "end": 31.34,
+     "word": "you're"
+    },
+    {
+     "start": 31.34,
+     "end": 31.5,
+     "word": "gonna"
+    },
+    {
+     "start": 31.5,
+     "end": 31.54,
+     "word": "pull"
+    },
+    {
+     "start": 31.54,
+     "end": 31.68,
+     "word": "it"
+    },
+    {
+     "start": 31.68,
+     "end": 31.84,
+     "word": "out"
+    },
+    {
+     "start": 31.84,
+     "end": 32.08,
+     "word": "to"
+    },
+    {
+     "start": 32.08,
+     "end": 32.3,
+     "word": "stall"
+    },
+    {
+     "start": 32.3,
+     "end": 32.74,
+     "word": "us."
+    },
+    {
+     "start": 32.74,
+     "end": 32.74,
+     "word": "Oh"
+    },
+    {
+     "start": 32.74,
+     "end": 33.84,
+     "word": "my"
+    },
+    {
+     "start": 33.84,
+     "end": 34.14,
+     "word": "god"
+    },
+    {
+     "start": 34.14,
+     "end": 34.5,
+     "word": "bro,"
+    },
+    {
+     "start": 34.7,
+     "end": 34.76,
+     "word": "I"
+    },
+    {
+     "start": 34.76,
+     "end": 34.94,
+     "word": "know"
+    },
+    {
+     "start": 34.94,
+     "end": 35.18,
+     "word": "you've"
+    },
+    {
+     "start": 35.18,
+     "end": 35.26,
+     "word": "felt"
+    },
+    {
+     "start": 35.26,
+     "end": 35.44,
+     "word": "that"
+    },
+    {
+     "start": 35.44,
+     "end": 35.68,
+     "word": "too,"
+    },
+    {
+     "start": 35.78,
+     "end": 35.88,
+     "word": "Jay."
+    },
+    {
+     "start": 36.28,
+     "end": 36.64,
+     "word": "Still"
+    },
+    {
+     "start": 36.64,
+     "end": 36.82,
+     "word": "again"
+    },
+    {
+     "start": 36.82,
+     "end": 37.02,
+     "word": "for"
+    },
+    {
+     "start": 37.02,
+     "end": 37.14,
+     "word": "the"
+    },
+    {
+     "start": 37.14,
+     "end": 37.46,
+     "word": "camera"
+    },
+    {
+     "start": 37.46,
+     "end": 37.6,
+     "word": "on"
+    },
+    {
+     "start": 37.6,
+     "end": 37.7,
+     "word": "the"
+    },
+    {
+     "start": 37.7,
+     "end": 37.94,
+     "word": "side."
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "The pilot gave Marlon a lesson.",
+   "subscribe": true,
+   "vocalsOnly": true
+  }
+ ]
+}

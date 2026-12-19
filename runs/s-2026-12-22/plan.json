@@ -1,0 +1,655 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "NICK ",
+    "white"
+   ],
+   [
+    "CAN'T DRIVE ",
+    "green"
+   ]
+  ],
+  [
+   [
+    "IN ",
+    "red"
+   ],
+   [
+    "GTA 6",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "NickEh30 🚗",
+   "note": "\"hey, get off the road\"",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/FamousOilyCroissantWutFace-CuaCzw-ahiIt7l8-",
+   "start": 0.0,
+   "end": 11.0,
+   "words": [
+    {
+     "start": 3.02,
+     "end": 3.66,
+     "word": "Hey"
+    },
+    {
+     "start": 3.66,
+     "end": 3.94,
+     "word": "get"
+    },
+    {
+     "start": 3.94,
+     "end": 4.14,
+     "word": "up"
+    },
+    {
+     "start": 4.14,
+     "end": 4.24,
+     "word": "the"
+    },
+    {
+     "start": 4.24,
+     "end": 4.8,
+     "word": "road"
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.19,
+    "w": 0.22,
+    "h": 0.43
+   },
+   "cropX": 0.5,
+   "say": "Nick hit the road in GTA 6.",
+   "vocalsOnly": true
+  },
+  {
+   "rank": 2,
+   "label": "NickEh30 📱",
+   "note": "he just wanted to indicate",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/TiredInexpensiveSpiderPRChase-WWl81JRA-40cQih8",
+   "start": 8.0,
+   "end": 22.0,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.16,
+     "word": "Let"
+    },
+    {
+     "start": 0.16,
+     "end": 0.18,
+     "word": "me"
+    },
+    {
+     "start": 0.18,
+     "end": 0.3,
+     "word": "get"
+    },
+    {
+     "start": 0.3,
+     "end": 0.44,
+     "word": "ahead"
+    },
+    {
+     "start": 0.44,
+     "end": 0.52,
+     "word": "of"
+    },
+    {
+     "start": 0.52,
+     "end": 0.68,
+     "word": "this"
+    },
+    {
+     "start": 0.68,
+     "end": 0.84,
+     "word": "guy."
+    },
+    {
+     "start": 1.16,
+     "end": 1.46,
+     "word": "I'm"
+    },
+    {
+     "start": 1.46,
+     "end": 1.6,
+     "word": "still"
+    },
+    {
+     "start": 1.6,
+     "end": 1.92,
+     "word": "obeying"
+    },
+    {
+     "start": 1.92,
+     "end": 2.04,
+     "word": "all"
+    },
+    {
+     "start": 2.04,
+     "end": 2.16,
+     "word": "the"
+    },
+    {
+     "start": 2.16,
+     "end": 2.44,
+     "word": "traffic"
+    },
+    {
+     "start": 2.44,
+     "end": 2.92,
+     "word": "rules."
+    },
+    {
+     "start": 6.01,
+     "end": 6.33,
+     "word": "Wow."
+    },
+    {
+     "start": 8.64,
+     "end": 8.9,
+     "word": "I"
+    },
+    {
+     "start": 8.9,
+     "end": 9.0,
+     "word": "can"
+    },
+    {
+     "start": 9.0,
+     "end": 9.44,
+     "word": "indicate?"
+    },
+    {
+     "start": 10.0,
+     "end": 10.14,
+     "word": "Wait,"
+    },
+    {
+     "start": 10.24,
+     "end": 10.34,
+     "word": "how"
+    },
+    {
+     "start": 10.34,
+     "end": 10.4,
+     "word": "do"
+    },
+    {
+     "start": 10.4,
+     "end": 10.5,
+     "word": "I"
+    },
+    {
+     "start": 10.5,
+     "end": 10.82,
+     "word": "indicate?"
+    },
+    {
+     "start": 15.88,
+     "end": 16.18,
+     "word": "Oh"
+    },
+    {
+     "start": 16.18,
+     "end": 16.26,
+     "word": "my"
+    },
+    {
+     "start": 16.26,
+     "end": 16.38,
+     "word": "god,"
+    },
+    {
+     "start": 16.5,
+     "end": 16.64,
+     "word": "no!"
+    },
+    {
+     "start": 16.94,
+     "end": 17.1,
+     "word": "I"
+    },
+    {
+     "start": 17.1,
+     "end": 17.18,
+     "word": "don't"
+    },
+    {
+     "start": 17.18,
+     "end": 17.3,
+     "word": "wanna"
+    },
+    {
+     "start": 17.3,
+     "end": 17.4,
+     "word": "be"
+    },
+    {
+     "start": 17.4,
+     "end": 17.58,
+     "word": "using"
+    },
+    {
+     "start": 17.58,
+     "end": 17.72,
+     "word": "the"
+    },
+    {
+     "start": 17.72,
+     "end": 17.84,
+     "word": "phone"
+    },
+    {
+     "start": 17.84,
+     "end": 18.08,
+     "word": "while"
+    },
+    {
+     "start": 18.08,
+     "end": 18.2,
+     "word": "driving!"
+    },
+    {
+     "start": 18.5,
+     "end": 18.66,
+     "word": "No!"
+    },
+    {
+     "start": 19.28,
+     "end": 19.6,
+     "word": "Oh"
+    },
+    {
+     "start": 19.6,
+     "end": 19.72,
+     "word": "my"
+    },
+    {
+     "start": 19.72,
+     "end": 20.02,
+     "word": "god."
+    },
+    {
+     "start": 20.22,
+     "end": 20.32,
+     "word": "I"
+    },
+    {
+     "start": 20.32,
+     "end": 20.46,
+     "word": "didn't"
+    },
+    {
+     "start": 20.46,
+     "end": 20.58,
+     "word": "mean"
+    },
+    {
+     "start": 20.58,
+     "end": 20.66,
+     "word": "to"
+    },
+    {
+     "start": 20.66,
+     "end": 20.78,
+     "word": "do"
+    },
+    {
+     "start": 20.78,
+     "end": 20.88,
+     "word": "that."
+    },
+    {
+     "start": 20.98,
+     "end": 20.98,
+     "word": "I"
+    },
+    {
+     "start": 20.98,
+     "end": 21.08,
+     "word": "wanted"
+    },
+    {
+     "start": 21.08,
+     "end": 21.2,
+     "word": "to"
+    },
+    {
+     "start": 21.2,
+     "end": 21.6,
+     "word": "indicate."
+    },
+    {
+     "start": 23.76,
+     "end": 24.08,
+     "word": "Wait,"
+    },
+    {
+     "start": 24.18,
+     "end": 24.28,
+     "word": "this"
+    },
+    {
+     "start": 24.28,
+     "end": 24.4,
+     "word": "is"
+    },
+    {
+     "start": 24.4,
+     "end": 24.54,
+     "word": "a"
+    },
+    {
+     "start": 24.54,
+     "end": 24.96,
+     "word": "crazy"
+    },
+    {
+     "start": 24.96,
+     "end": 25.54,
+     "word": "POV."
+    },
+    {
+     "start": 25.96,
+     "end": 26.24,
+     "word": "What"
+    },
+    {
+     "start": 26.24,
+     "end": 26.56,
+     "word": "app,"
+    },
+    {
+     "start": 26.7,
+     "end": 27.14,
+     "word": "contacts,"
+    },
+    {
+     "start": 27.5,
+     "end": 27.98,
+     "word": "unavailable"
+    },
+    {
+     "start": 27.98,
+     "end": 28.48,
+     "word": "fitness,"
+    },
+    {
+     "start": 29.06,
+     "end": 29.38,
+     "word": "weather?"
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.19,
+    "w": 0.22,
+    "h": 0.43
+   },
+   "cropX": 0.5,
+   "say": "Then he tried to use his turn signal.",
+   "subscribe": true,
+   "vocalsOnly": true
+  },
+  {
+   "rank": 3,
+   "label": "NickEh30 😭",
+   "note": "\"sir I need your car\"",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/FurryConsiderateMinkNononoCat-IZkn5Eav5mF7L2nu",
+   "start": 22.0,
+   "end": 31.0,
+   "words": [
+    {
+     "start": 10.32,
+     "end": 10.5,
+     "word": "Wow,"
+    },
+    {
+     "start": 10.6,
+     "end": 10.66,
+     "word": "did"
+    },
+    {
+     "start": 10.66,
+     "end": 10.72,
+     "word": "I"
+    },
+    {
+     "start": 10.72,
+     "end": 10.82,
+     "word": "get"
+    },
+    {
+     "start": 10.82,
+     "end": 10.96,
+     "word": "shot"
+    },
+    {
+     "start": 10.96,
+     "end": 11.1,
+     "word": "from"
+    },
+    {
+     "start": 11.1,
+     "end": 11.3,
+     "word": "someone"
+    },
+    {
+     "start": 11.3,
+     "end": 11.54,
+     "word": "else?"
+    },
+    {
+     "start": 11.96,
+     "end": 12.24,
+     "word": "I"
+    },
+    {
+     "start": 12.24,
+     "end": 12.4,
+     "word": "can't"
+    },
+    {
+     "start": 12.4,
+     "end": 12.54,
+     "word": "even"
+    },
+    {
+     "start": 12.54,
+     "end": 12.76,
+     "word": "tell."
+    },
+    {
+     "start": 13.34,
+     "end": 13.62,
+     "word": "I"
+    },
+    {
+     "start": 13.62,
+     "end": 13.76,
+     "word": "did."
+    },
+    {
+     "start": 14.46,
+     "end": 14.78,
+     "word": "Crap."
+    },
+    {
+     "start": 16.48,
+     "end": 17.0,
+     "word": "I"
+    },
+    {
+     "start": 17.0,
+     "end": 17.1,
+     "word": "dropped"
+    },
+    {
+     "start": 17.1,
+     "end": 17.26,
+     "word": "my"
+    },
+    {
+     "start": 17.26,
+     "end": 17.52,
+     "word": "shotgun"
+    },
+    {
+     "start": 17.52,
+     "end": 17.9,
+     "word": "and"
+    },
+    {
+     "start": 17.9,
+     "end": 18.24,
+     "word": "nothing's"
+    },
+    {
+     "start": 18.24,
+     "end": 18.62,
+     "word": "reloaded."
+    },
+    {
+     "start": 25.24,
+     "end": 25.4,
+     "word": "I"
+    },
+    {
+     "start": 25.4,
+     "end": 25.48,
+     "word": "need"
+    },
+    {
+     "start": 25.48,
+     "end": 25.6,
+     "word": "your"
+    },
+    {
+     "start": 25.6,
+     "end": 25.8,
+     "word": "car."
+    },
+    {
+     "start": 27.96,
+     "end": 28.48,
+     "word": "Oh"
+    },
+    {
+     "start": 28.48,
+     "end": 28.82,
+     "word": "my"
+    },
+    {
+     "start": 28.82,
+     "end": 29.16,
+     "word": "god."
+    },
+    {
+     "start": 29.72,
+     "end": 30.08,
+     "word": "This"
+    },
+    {
+     "start": 30.08,
+     "end": 30.24,
+     "word": "is"
+    },
+    {
+     "start": 30.24,
+     "end": 30.74,
+     "word": "crazy."
+    },
+    {
+     "start": 32.12,
+     "end": 32.64,
+     "word": "I"
+    },
+    {
+     "start": 32.64,
+     "end": 32.76,
+     "word": "gotta"
+    },
+    {
+     "start": 32.76,
+     "end": 32.98,
+     "word": "reload."
+    },
+    {
+     "start": 33.72,
+     "end": 33.9,
+     "word": "I"
+    },
+    {
+     "start": 33.9,
+     "end": 34.14,
+     "word": "gotta"
+    },
+    {
+     "start": 34.14,
+     "end": 34.38,
+     "word": "reload."
+    },
+    {
+     "start": 35.46,
+     "end": 35.98,
+     "word": "This"
+    },
+    {
+     "start": 35.98,
+     "end": 36.1,
+     "word": "is"
+    },
+    {
+     "start": 36.1,
+     "end": 36.44,
+     "word": "actually"
+    },
+    {
+     "start": 36.44,
+     "end": 36.84,
+     "word": "crazy."
+    },
+    {
+     "start": 40.46,
+     "end": 40.98,
+     "word": "Wow,"
+    },
+    {
+     "start": 41.74,
+     "end": 41.84,
+     "word": "that"
+    },
+    {
+     "start": 41.84,
+     "end": 42.02,
+     "word": "was"
+    },
+    {
+     "start": 42.02,
+     "end": 42.06,
+     "word": "crazy."
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.2,
+    "w": 0.22,
+    "h": 0.42
+   },
+   "cropX": 0.5,
+   "say": "And then he needed a new car.",
+   "vocalsOnly": true
+  }
+ ]
+}

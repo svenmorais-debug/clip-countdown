@@ -1,0 +1,338 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "STREAMERS ",
+    "white"
+   ],
+   [
+    "WENT CRAZY ",
+    "green"
+   ]
+  ],
+  [
+   [
+    "THIS ",
+    "red"
+   ],
+   [
+    "WEEK",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "JasonTheWeen 🏀",
+   "note": "CORE vs randoms",
+   "streamer": "jasontheween",
+   "clipUrl": "https://www.twitch.tv/jasontheween/clip/EndearingClumsyRadicchioTakeNRG-cOyuBBeTmF6cAWYf",
+   "start": 0.0,
+   "end": 14.9,
+   "words": [],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "CORE took on the randoms.",
+   "vocalsOnly": true
+  },
+  {
+   "rank": 2,
+   "label": "Jynxzi ♟️",
+   "note": "\"hard stuck 500 elo forever\"",
+   "streamer": "Jynxzi",
+   "clipUrl": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+   "start": 0.0,
+   "end": 15.8,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.4,
+     "word": "mentally."
+    },
+    {
+     "start": 1.32,
+     "end": 1.74,
+     "word": "Offer"
+    },
+    {
+     "start": 1.74,
+     "end": 2.08,
+     "word": "trade,"
+    },
+    {
+     "start": 2.14,
+     "end": 2.34,
+     "word": "his"
+    },
+    {
+     "start": 2.34,
+     "end": 2.7,
+     "word": "rook's"
+    },
+    {
+     "start": 2.7,
+     "end": 2.84,
+     "word": "gonna"
+    },
+    {
+     "start": 2.84,
+     "end": 3.12,
+     "word": "run"
+    },
+    {
+     "start": 3.12,
+     "end": 3.68,
+     "word": "to"
+    },
+    {
+     "start": 3.68,
+     "end": 3.8,
+     "word": "the"
+    },
+    {
+     "start": 3.8,
+     "end": 4.36,
+     "word": "side"
+    },
+    {
+     "start": 4.36,
+     "end": 4.84,
+     "word": "and"
+    },
+    {
+     "start": 4.84,
+     "end": 5.16,
+     "word": "then"
+    },
+    {
+     "start": 5.16,
+     "end": 5.4,
+     "word": "we"
+    },
+    {
+     "start": 5.4,
+     "end": 5.52,
+     "word": "could"
+    },
+    {
+     "start": 5.52,
+     "end": 5.78,
+     "word": "check."
+    },
+    {
+     "start": 8.32,
+     "end": 8.88,
+     "word": "Oh,"
+    },
+    {
+     "start": 8.98,
+     "end": 9.18,
+     "word": "he's"
+    },
+    {
+     "start": 9.18,
+     "end": 9.48,
+     "word": "trading"
+    },
+    {
+     "start": 9.48,
+     "end": 9.68,
+     "word": "while"
+    },
+    {
+     "start": 9.68,
+     "end": 9.86,
+     "word": "down"
+    },
+    {
+     "start": 9.86,
+     "end": 10.16,
+     "word": "six"
+    },
+    {
+     "start": 10.16,
+     "end": 10.68,
+     "word": "material."
+    },
+    {
+     "start": 11.32,
+     "end": 11.6,
+     "word": "Flap"
+    },
+    {
+     "start": 11.6,
+     "end": 11.7,
+     "word": "-a"
+    },
+    {
+     "start": 11.7,
+     "end": 11.92,
+     "word": "-dap"
+    },
+    {
+     "start": 11.92,
+     "end": 12.18,
+     "word": "-a,"
+    },
+    {
+     "start": 12.4,
+     "end": 12.58,
+     "word": "hard"
+    },
+    {
+     "start": 12.58,
+     "end": 12.82,
+     "word": "-stuck"
+    },
+    {
+     "start": 12.82,
+     "end": 13.4,
+     "word": "500"
+    },
+    {
+     "start": 13.4,
+     "end": 13.66,
+     "word": "elo"
+    },
+    {
+     "start": 13.66,
+     "end": 13.96,
+     "word": "forever."
+    },
+    {
+     "start": 14.76,
+     "end": 15.08,
+     "word": "All"
+    },
+    {
+     "start": 15.08,
+     "end": 15.36,
+     "word": "right."
+    }
+   ],
+   "facecam": {
+    "x": 0.73,
+    "y": 0.62,
+    "w": 0.25,
+    "h": 0.38
+   },
+   "cropX": 0.45,
+   "say": "Jynxzi roasted his opponent.",
+   "subscribe": true
+  },
+  {
+   "rank": 3,
+   "label": "TheBurntPeanut 🦖",
+   "note": "RIP Hutch",
+   "streamer": "TheBurntPeanut",
+   "clipUrl": "https://www.twitch.tv/theburntpeanut/clip/CaringExcitedBulgogiCeilingCat-9UPAFJMqXo4r3eDJ",
+   "start": 2.0,
+   "end": 12.5,
+   "words": [
+    {
+     "start": 2.32,
+     "end": 2.82,
+     "word": "No,"
+    },
+    {
+     "start": 2.96,
+     "end": 3.24,
+     "word": "no,"
+    },
+    {
+     "start": 3.24,
+     "end": 3.58,
+     "word": "no,"
+    },
+    {
+     "start": 3.58,
+     "end": 3.8,
+     "word": "no,"
+    },
+    {
+     "start": 3.8,
+     "end": 4.32,
+     "word": "no"
+    },
+    {
+     "start": 6.6,
+     "end": 6.74,
+     "word": "What"
+    },
+    {
+     "start": 6.74,
+     "end": 7.4,
+     "word": "the"
+    },
+    {
+     "start": 7.4,
+     "end": 8.16,
+     "word": "fuck?"
+    },
+    {
+     "start": 8.32,
+     "end": 9.1,
+     "word": "Hey"
+    },
+    {
+     "start": 10.12,
+     "end": 10.62,
+     "word": "What"
+    },
+    {
+     "start": 10.62,
+     "end": 10.86,
+     "word": "the"
+    },
+    {
+     "start": 10.86,
+     "end": 11.44,
+     "word": "hell?"
+    },
+    {
+     "start": 16.47,
+     "end": 16.57,
+     "word": "Hunch,"
+    },
+    {
+     "start": 18.91,
+     "end": 19.89,
+     "word": "hunch,"
+    },
+    {
+     "start": 21.65,
+     "end": 22.75,
+     "word": "hunch,"
+    },
+    {
+     "start": 24.74,
+     "end": 25.48,
+     "word": "hunch,"
+    },
+    {
+     "start": 27.81,
+     "end": 28.49,
+     "word": "hunch"
+    },
+    {
+     "start": 28.49,
+     "end": 28.73,
+     "word": "Wake"
+    },
+    {
+     "start": 28.73,
+     "end": 28.93,
+     "word": "up"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "And Peanut lost his teammate.",
+   "vocalsOnly": true
+  }
+ ]
+}

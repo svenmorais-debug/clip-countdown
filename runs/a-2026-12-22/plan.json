@@ -1,0 +1,179 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "PEANUT'S ",
+    "white"
+   ],
+   [
+    "PRANK CALL ",
+    "green"
+   ]
+  ],
+  [
+   [
+    "WENT ",
+    "red"
+   ],
+   [
+    "WRONG",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "TheBurntPeanut ☎️",
+   "note": "\"is your refrigerator running?\"",
+   "streamer": "TheBurntPeanut",
+   "clipUrl": "https://www.twitch.tv/theburntpeanut/clip/HardElegantGoshawkCclamChamp-L7OzEGjoVUhX_06b",
+   "start": 0.0,
+   "end": 38.0,
+   "words": [
+    {
+     "start": 0.05,
+     "end": 0.55,
+     "word": "All"
+    },
+    {
+     "start": 0.55,
+     "end": 0.75,
+     "word": "right,"
+    },
+    {
+     "start": 0.77,
+     "end": 0.95,
+     "word": "I'm"
+    },
+    {
+     "start": 0.95,
+     "end": 0.99,
+     "word": "gonna"
+    },
+    {
+     "start": 0.99,
+     "end": 1.11,
+     "word": "get"
+    },
+    {
+     "start": 1.11,
+     "end": 1.17,
+     "word": "a"
+    },
+    {
+     "start": 1.17,
+     "end": 1.25,
+     "word": "quick"
+    },
+    {
+     "start": 1.25,
+     "end": 1.47,
+     "word": "phone"
+    },
+    {
+     "start": 1.47,
+     "end": 1.61,
+     "word": "call"
+    },
+    {
+     "start": 1.61,
+     "end": 1.83,
+     "word": "one"
+    },
+    {
+     "start": 1.83,
+     "end": 2.11,
+     "word": "second."
+    },
+    {
+     "start": 2.23,
+     "end": 2.41,
+     "word": "No,"
+    },
+    {
+     "start": 2.47,
+     "end": 2.61,
+     "word": "no,"
+    },
+    {
+     "start": 2.67,
+     "end": 2.71,
+     "word": "no,"
+    },
+    {
+     "start": 2.71,
+     "end": 2.85,
+     "word": "you"
+    },
+    {
+     "start": 2.85,
+     "end": 2.99,
+     "word": "take"
+    },
+    {
+     "start": 2.99,
+     "end": 3.19,
+     "word": "that"
+    },
+    {
+     "start": 3.19,
+     "end": 3.31,
+     "word": "you"
+    },
+    {
+     "start": 3.31,
+     "end": 3.45,
+     "word": "take"
+    },
+    {
+     "start": 3.45,
+     "end": 3.59,
+     "word": "that."
+    },
+    {
+     "start": 3.87,
+     "end": 4.15,
+     "word": "Hello"
+    },
+    {
+     "start": 9.32,
+     "end": 9.6,
+     "word": "Hello"
+    },
+    {
+     "start": 20.14,
+     "end": 20.42,
+     "word": "Why"
+    },
+    {
+     "start": 20.42,
+     "end": 20.7,
+     "word": "yes,"
+    },
+    {
+     "start": 20.7,
+     "end": 21.18,
+     "word": "it"
+    },
+    {
+     "start": 21.18,
+     "end": 21.6,
+     "word": "is"
+    },
+    {
+     "start": 29.41,
+     "end": 29.69,
+     "word": "Hey"
+    }
+   ],
+   "facecam": null,
+   "cropX": 0.5,
+   "say": "Peanut got a phone call.",
+   "subscribe": true
+  }
+ ]
+}
