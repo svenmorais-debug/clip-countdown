@@ -1251,7 +1251,8 @@
     "h": 0.4
    },
    "cropX": 0.5,
-   "say": "And lost to a silver."
+   "say": "And lost to a silver.",
+   "vocalsOnly": true
   }
  ]
 }
