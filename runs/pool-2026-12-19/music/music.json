@@ -1,0 +1,317 @@
+{
+ "a-2026-12-21_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    15
+   ]
+  ]
+ },
+ "a-2026-12-21_2": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    53
+   ]
+  ]
+ },
+ "a-2026-12-21_3": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    55
+   ]
+  ]
+ },
+ "s-2026-12-21_5": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    8
+   ]
+  ]
+ },
+ "s-2026-12-21_4": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    13
+   ]
+  ]
+ },
+ "s-2026-12-21_3": {
+  "musicSec": [
+   13,
+   14,
+   18
+  ],
+  "musicShare": 0.14,
+  "quietWindows": [
+   [
+    0,
+    13
+   ]
+  ]
+ },
+ "s-2026-12-21_2": {
+  "musicSec": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "musicShare": 0.56,
+  "quietWindows": [
+   [
+    21,
+    32
+   ]
+  ]
+ },
+ "s-2026-12-21_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    10
+   ]
+  ]
+ },
+ "a-2026-12-22_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    39
+   ]
+  ]
+ },
+ "s-2026-12-22_1": {
+  "musicSec": [
+   6
+  ],
+  "musicShare": 0.09,
+  "quietWindows": [
+   [
+    0,
+    6
+   ]
+  ]
+ },
+ "s-2026-12-22_2": {
+  "musicSec": [
+   3,
+   4
+  ],
+  "musicShare": 0.07,
+  "quietWindows": [
+   [
+    5,
+    30
+   ]
+  ]
+ },
+ "s-2026-12-22_3": {
+  "musicSec": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   14,
+   16,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   26,
+   28,
+   29,
+   33,
+   34,
+   37,
+   38
+  ],
+  "musicShare": 0.62,
+  "quietWindows": []
+ },
+ "a-2026-12-23_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    38
+   ]
+  ]
+ },
+ "s-2026-12-23_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    34
+   ]
+  ]
+ },
+ "s-2026-12-23_2": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    34
+   ]
+  ]
+ },
+ "s-2026-12-23_3": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "s-2026-12-23_4": {
+  "musicSec": [
+   0,
+   2,
+   3,
+   7,
+   8,
+   9,
+   10,
+   11,
+   15,
+   16,
+   17,
+   18
+  ],
+  "musicShare": 0.4,
+  "quietWindows": [
+   [
+    19,
+    30
+   ]
+  ]
+ },
+ "a-2026-12-24_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    27
+   ]
+  ]
+ },
+ "a-2026-12-24_2": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    29
+   ]
+  ]
+ },
+ "a-2026-12-24_3": {
+  "musicSec": [
+   6,
+   7,
+   9,
+   10,
+   15
+  ],
+  "musicShare": 0.17,
+  "quietWindows": [
+   [
+    0,
+    6
+   ],
+   [
+    16,
+    29
+   ]
+  ]
+ },
+ "s-2026-12-24_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    14
+   ]
+  ]
+ },
+ "s-2026-12-24_2": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    15
+   ]
+  ]
+ },
+ "s-2026-12-24_3": {
+  "musicSec": [
+   9,
+   12,
+   13,
+   14,
+   15,
+   20,
+   23
+  ],
+  "musicShare": 0.23,
+  "quietWindows": [
+   [
+    0,
+    9
+   ],
+   [
+    24,
+    30
+   ]
+  ]
+ }
+}
