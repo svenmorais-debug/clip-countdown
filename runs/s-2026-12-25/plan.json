@@ -485,15 +485,9 @@
      "word": "down."
     }
    ],
-   "facecam": {
-    "x": 0.04,
-    "y": 0.6,
-    "w": 0.27,
-    "h": 0.4
-   },
-   "cropX": 0.5,
+   "facecam": null,
+   "cropX": 0.0,
    "say": "Jynxzi's mod has a story.",
-   "cropBottom": 0.12,
    "subscribe": true
   },
   {
