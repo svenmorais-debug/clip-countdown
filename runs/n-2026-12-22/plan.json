@@ -448,7 +448,8 @@
    "facecam": null,
    "cropX": 0.5,
    "say": "Ron made a promise.",
-   "subscribe": true
+   "subscribe": true,
+   "cropBottom": 0.1
   },
   {
    "rank": 2,
@@ -456,7 +457,7 @@
    "note": "\"just one more break\"",
    "streamer": "stableronaldo",
    "clipUrl": "https://www.twitch.tv/stableronaldo/clip/SecretiveSmallTaroMingLee-BbJ4AsXKAchifbvS",
-   "start": 21.5,
+   "start": 24.0,
    "end": 30.0,
    "words": [
     {
@@ -872,7 +873,8 @@
    ],
    "facecam": null,
    "cropX": 0.5,
-   "say": "But he needs a few breaks first."
+   "say": "But he needs a few breaks first.",
+   "cropBottom": 0.1
   }
  ]
 }
