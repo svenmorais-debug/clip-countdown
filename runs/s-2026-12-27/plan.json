@@ -1,0 +1,395 @@
+{
+ "style": "peak",
+ "mode": "react",
+ "title": [
+  [
+   [
+    "NICK'S ",
+    "white"
+   ],
+   [
+    "FAMILY FRIENDLY ",
+    "green"
+   ]
+  ],
+  [
+   [
+    "STREAM ",
+    "red"
+   ],
+   [
+    "FAILED",
+    "blue"
+   ]
+  ]
+ ],
+ "watermark": "@theclipcountdownyt",
+ "picks": [
+  {
+   "rank": 1,
+   "label": "NickEh30 😭",
+   "note": "\"he did it first\"",
+   "streamer": "NickEh30",
+   "clipUrl": "https://www.twitch.tv/nickeh30/clip/SuaveFaithfulWerewolfRitzMitz-dMNKvqyEnZo-6Ge_",
+   "start": 11.5,
+   "end": 44.0,
+   "words": [
+    {
+     "start": 2.0,
+     "end": 2.5,
+     "word": "All"
+    },
+    {
+     "start": 5.41,
+     "end": 6.19,
+     "word": "right,"
+    },
+    {
+     "start": 6.21,
+     "end": 6.25,
+     "word": "well"
+    },
+    {
+     "start": 6.25,
+     "end": 6.37,
+     "word": "there's"
+    },
+    {
+     "start": 6.37,
+     "end": 6.47,
+     "word": "Wing"
+    },
+    {
+     "start": 6.47,
+     "end": 6.89,
+     "word": "Chimes."
+    },
+    {
+     "start": 7.17,
+     "end": 7.47,
+     "word": "All"
+    },
+    {
+     "start": 7.47,
+     "end": 7.89,
+     "word": "right."
+    },
+    {
+     "start": 12.28,
+     "end": 12.66,
+     "word": "You"
+    },
+    {
+     "start": 12.66,
+     "end": 12.76,
+     "word": "did"
+    },
+    {
+     "start": 12.76,
+     "end": 12.88,
+     "word": "it."
+    },
+    {
+     "start": 12.88,
+     "end": 12.96,
+     "word": "Wait,"
+    },
+    {
+     "start": 13.14,
+     "end": 13.14,
+     "word": "wait,"
+    },
+    {
+     "start": 13.14,
+     "end": 13.4,
+     "word": "wait,"
+    },
+    {
+     "start": 13.48,
+     "end": 13.54,
+     "word": "wait,"
+    },
+    {
+     "start": 13.64,
+     "end": 13.64,
+     "word": "wait."
+    },
+    {
+     "start": 13.7,
+     "end": 13.84,
+     "word": "There's"
+    },
+    {
+     "start": 13.84,
+     "end": 14.06,
+     "word": "no"
+    },
+    {
+     "start": 14.06,
+     "end": 14.38,
+     "word": "way."
+    },
+    {
+     "start": 16.38,
+     "end": 16.76,
+     "word": "No,"
+    },
+    {
+     "start": 16.76,
+     "end": 17.14,
+     "word": "no,"
+    },
+    {
+     "start": 17.3,
+     "end": 17.56,
+     "word": "no,"
+    },
+    {
+     "start": 17.56,
+     "end": 17.76,
+     "word": "no."
+    },
+    {
+     "start": 17.82,
+     "end": 18.06,
+     "word": "This"
+    },
+    {
+     "start": 18.06,
+     "end": 18.2,
+     "word": "is"
+    },
+    {
+     "start": 18.2,
+     "end": 18.3,
+     "word": "a"
+    },
+    {
+     "start": 18.3,
+     "end": 18.66,
+     "word": "family"
+    },
+    {
+     "start": 18.66,
+     "end": 19.02,
+     "word": "-friendly"
+    },
+    {
+     "start": 19.02,
+     "end": 19.26,
+     "word": "stream."
+    },
+    {
+     "start": 19.86,
+     "end": 20.12,
+     "word": "Okay."
+    },
+    {
+     "start": 20.26,
+     "end": 20.32,
+     "word": "You"
+    },
+    {
+     "start": 20.32,
+     "end": 20.44,
+     "word": "want"
+    },
+    {
+     "start": 20.44,
+     "end": 20.5,
+     "word": "to"
+    },
+    {
+     "start": 20.5,
+     "end": 20.64,
+     "word": "go?"
+    },
+    {
+     "start": 21.4,
+     "end": 21.78,
+     "word": "Hold"
+    },
+    {
+     "start": 21.78,
+     "end": 21.92,
+     "word": "up."
+    },
+    {
+     "start": 22.64,
+     "end": 22.76,
+     "word": "How"
+    },
+    {
+     "start": 22.76,
+     "end": 22.82,
+     "word": "about"
+    },
+    {
+     "start": 22.82,
+     "end": 22.94,
+     "word": "that?"
+    },
+    {
+     "start": 23.7,
+     "end": 23.84,
+     "word": "Oh,"
+    },
+    {
+     "start": 23.94,
+     "end": 24.02,
+     "word": "take"
+    },
+    {
+     "start": 24.02,
+     "end": 24.28,
+     "word": "it."
+    },
+    {
+     "start": 24.54,
+     "end": 24.92,
+     "word": "Yo,"
+    },
+    {
+     "start": 25.1,
+     "end": 25.42,
+     "word": "chill."
+    },
+    {
+     "start": 26.48,
+     "end": 26.86,
+     "word": "Oh."
+    },
+    {
+     "start": 28.08,
+     "end": 28.46,
+     "word": "I'm"
+    },
+    {
+     "start": 28.46,
+     "end": 28.64,
+     "word": "sorry"
+    },
+    {
+     "start": 28.64,
+     "end": 29.02,
+     "word": "guys."
+    },
+    {
+     "start": 37.11,
+     "end": 37.49,
+     "word": "Oh"
+    },
+    {
+     "start": 37.49,
+     "end": 37.87,
+     "word": "crap."
+    },
+    {
+     "start": 39.29,
+     "end": 39.39,
+     "word": "Oh,"
+    },
+    {
+     "start": 39.49,
+     "end": 39.61,
+     "word": "crap."
+    },
+    {
+     "start": 39.89,
+     "end": 40.09,
+     "word": "Alphysers."
+    },
+    {
+     "start": 40.15,
+     "end": 40.23,
+     "word": "It's"
+    },
+    {
+     "start": 40.23,
+     "end": 40.31,
+     "word": "not"
+    },
+    {
+     "start": 40.31,
+     "end": 40.43,
+     "word": "what"
+    },
+    {
+     "start": 40.43,
+     "end": 40.51,
+     "word": "it"
+    },
+    {
+     "start": 40.51,
+     "end": 40.61,
+     "word": "looks"
+    },
+    {
+     "start": 40.61,
+     "end": 40.77,
+     "word": "like."
+    },
+    {
+     "start": 40.89,
+     "end": 40.91,
+     "word": "He"
+    },
+    {
+     "start": 40.91,
+     "end": 41.03,
+     "word": "did"
+    },
+    {
+     "start": 41.03,
+     "end": 41.11,
+     "word": "it"
+    },
+    {
+     "start": 41.11,
+     "end": 41.33,
+     "word": "first."
+    },
+    {
+     "start": 41.99,
+     "end": 42.19,
+     "word": "He"
+    },
+    {
+     "start": 42.19,
+     "end": 42.65,
+     "word": "swore."
+    },
+    {
+     "start": 42.81,
+     "end": 43.01,
+     "word": "That's"
+    },
+    {
+     "start": 43.01,
+     "end": 43.11,
+     "word": "not"
+    },
+    {
+     "start": 43.11,
+     "end": 43.37,
+     "word": "family"
+    },
+    {
+     "start": 43.37,
+     "end": 43.67,
+     "word": "-friendly."
+    }
+   ],
+   "facecam": {
+    "x": 0,
+    "y": 0.19,
+    "w": 0.22,
+    "h": 0.43
+   },
+   "cropX": 0.5,
+   "say": "Nick tried to keep it family friendly.",
+   "subscribe": true,
+   "vocalsOnly": true
+  }
+ ]
+}
