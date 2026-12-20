@@ -703,7 +703,8 @@
    },
    "cropX": 0.6,
    "say": "Then his teammate did not listen.",
-   "cropBottom": 0.12
+   "cropBottom": 0.12,
+   "vocalsOnly": true
   }
  ]
 }
