@@ -1,0 +1,158 @@
+{
+ "t_caseoh__1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    60
+   ]
+  ]
+ },
+ "t_jynxzi_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    26
+   ]
+  ]
+ },
+ "t_joe_bartolozzi_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    29
+   ]
+  ]
+ },
+ "t_lacy_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    14
+   ]
+  ]
+ },
+ "t_stableronaldo_1": {
+  "musicSec": [
+   0,
+   1,
+   12,
+   13,
+   14
+  ],
+  "musicShare": 0.17,
+  "quietWindows": [
+   [
+    2,
+    12
+   ],
+   [
+    15,
+    30
+   ]
+  ]
+ },
+ "t_theburntpeanut_1": {
+  "musicSec": [
+   2,
+   6,
+   8,
+   9
+  ],
+  "musicShare": 0.24,
+  "quietWindows": [
+   [
+    10,
+    17
+   ]
+  ]
+ },
+ "t_jasontheween_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "t_theburntpeanut_2": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    17
+   ]
+  ]
+ },
+ "t_theburntpeanut_3": {
+  "musicSec": [
+   7,
+   9
+  ],
+  "musicShare": 0.07,
+  "quietWindows": [
+   [
+    0,
+    7
+   ],
+   [
+    10,
+    30
+   ]
+  ]
+ },
+ "t_theburntpeanut_4": {
+  "musicSec": [
+   10,
+   21,
+   22,
+   25,
+   26
+  ],
+  "musicShare": 0.18,
+  "quietWindows": [
+   [
+    0,
+    10
+   ],
+   [
+    11,
+    21
+   ]
+  ]
+ },
+ "t_nickeh30_1": {
+  "musicSec": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "musicShare": 0.89,
+  "quietWindows": []
+ },
+ "t_silky_1": {
+  "musicSec": [],
+  "musicShare": 0.0,
+  "quietWindows": [
+   [
+    0,
+    60
+   ]
+  ]
+ }
+}
