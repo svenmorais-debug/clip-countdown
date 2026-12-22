@@ -1,0 +1,72 @@
+{
+ "j_replaces": {
+  "musicSec": [
+   12,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ],
+  "musicShare": 0.18,
+  "quietWindows": [
+   [
+    0,
+    12
+   ],
+   [
+    13,
+    50
+   ]
+  ]
+ },
+ "j_insane": {
+  "musicSec": [
+   51
+  ],
+  "musicShare": 0.02,
+  "quietWindows": [
+   [
+    0,
+    51
+   ],
+   [
+    52,
+    60
+   ]
+  ]
+ },
+ "j_mad": {
+  "musicSec": [
+   6
+  ],
+  "musicShare": 0.04,
+  "quietWindows": [
+   [
+    0,
+    6
+   ],
+   [
+    7,
+    24
+   ]
+  ]
+ },
+ "j_new": {
+  "musicSec": [
+   28
+  ],
+  "musicShare": 0.03,
+  "quietWindows": [
+   [
+    0,
+    28
+   ]
+  ]
+ }
+}
