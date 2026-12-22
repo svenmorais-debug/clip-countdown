@@ -653,7 +653,8 @@
    },
    "cropX": 0.5,
    "say": "Then it got scary.",
-   "subscribe": true
+   "subscribe": true,
+   "vocalsOnly": true
   }
  ]
 }
