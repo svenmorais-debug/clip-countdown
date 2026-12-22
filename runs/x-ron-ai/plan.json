@@ -346,8 +346,8 @@
    "note": "the AI built him a house in seconds",
    "streamer": "Stable Ronaldo",
    "clipUrl": "https://www.twitch.tv/stableronaldo/clip/BadHumbleRutabagaMau5-caJAsFDpHu6wWUOK",
-   "start": 27.0,
-   "end": 53.0,
+   "start": 23.5,
+   "end": 31.0,
    "words": [
     {
      "start": 25.65,
@@ -653,8 +653,323 @@
    },
    "cropX": 0.5,
    "say": "Then it got scary.",
-   "subscribe": true,
    "vocalsOnly": true
+  },
+  {
+   "rank": 3,
+   "label": "Ron 🏠",
+   "note": "\"is this not scary?\"",
+   "streamer": "Stable Ronaldo",
+   "clipUrl": "https://www.twitch.tv/stableronaldo/clip/BadHumbleRutabagaMau5-caJAsFDpHu6wWUOK",
+   "start": 41.0,
+   "end": 53.0,
+   "words": [
+    {
+     "start": 25.65,
+     "end": 26.11,
+     "word": "Show"
+    },
+    {
+     "start": 26.11,
+     "end": 26.21,
+     "word": "me"
+    },
+    {
+     "start": 26.21,
+     "end": 26.29,
+     "word": "the"
+    },
+    {
+     "start": 26.29,
+     "end": 26.41,
+     "word": "full"
+    },
+    {
+     "start": 26.41,
+     "end": 26.57,
+     "word": "house"
+    },
+    {
+     "start": 26.57,
+     "end": 26.75,
+     "word": "show"
+    },
+    {
+     "start": 26.75,
+     "end": 26.87,
+     "word": "me"
+    },
+    {
+     "start": 26.87,
+     "end": 27.93,
+     "word": "what"
+    },
+    {
+     "start": 39.06,
+     "end": 39.82,
+     "word": "the"
+    },
+    {
+     "start": 39.82,
+     "end": 40.76,
+     "word": "fuck"
+    },
+    {
+     "start": 40.76,
+     "end": 41.06,
+     "word": "did"
+    },
+    {
+     "start": 41.06,
+     "end": 41.18,
+     "word": "I"
+    },
+    {
+     "start": 41.18,
+     "end": 41.34,
+     "word": "just"
+    },
+    {
+     "start": 41.34,
+     "end": 41.74,
+     "word": "watch?"
+    },
+    {
+     "start": 41.84,
+     "end": 42.24,
+     "word": "I"
+    },
+    {
+     "start": 42.24,
+     "end": 42.44,
+     "word": "didn't"
+    },
+    {
+     "start": 42.44,
+     "end": 42.62,
+     "word": "even"
+    },
+    {
+     "start": 42.62,
+     "end": 42.92,
+     "word": "know"
+    },
+    {
+     "start": 42.92,
+     "end": 43.22,
+     "word": "those"
+    },
+    {
+     "start": 43.22,
+     "end": 43.32,
+     "word": "were"
+    },
+    {
+     "start": 43.32,
+     "end": 43.72,
+     "word": "commands"
+    },
+    {
+     "start": 43.72,
+     "end": 44.0,
+     "word": "in"
+    },
+    {
+     "start": 44.0,
+     "end": 44.08,
+     "word": "the"
+    },
+    {
+     "start": 44.08,
+     "end": 44.54,
+     "word": "game."
+    },
+    {
+     "start": 44.6,
+     "end": 45.12,
+     "word": "How"
+    },
+    {
+     "start": 45.12,
+     "end": 45.28,
+     "word": "did"
+    },
+    {
+     "start": 45.28,
+     "end": 45.42,
+     "word": "it"
+    },
+    {
+     "start": 45.42,
+     "end": 45.6,
+     "word": "know"
+    },
+    {
+     "start": 45.6,
+     "end": 46.06,
+     "word": "exact"
+    },
+    {
+     "start": 46.06,
+     "end": 46.66,
+     "word": "pinpo?"
+    },
+    {
+     "start": 46.96,
+     "end": 47.08,
+     "word": "Is"
+    },
+    {
+     "start": 47.08,
+     "end": 47.2,
+     "word": "this"
+    },
+    {
+     "start": 47.2,
+     "end": 47.42,
+     "word": "not"
+    },
+    {
+     "start": 47.42,
+     "end": 47.9,
+     "word": "fucking"
+    },
+    {
+     "start": 47.9,
+     "end": 48.54,
+     "word": "scary?"
+    },
+    {
+     "start": 53.35,
+     "end": 53.81,
+     "word": "Get"
+    },
+    {
+     "start": 53.81,
+     "end": 53.97,
+     "word": "more"
+    },
+    {
+     "start": 53.97,
+     "end": 54.33,
+     "word": "specific"
+    },
+    {
+     "start": 54.33,
+     "end": 54.65,
+     "word": "to"
+    },
+    {
+     "start": 54.65,
+     "end": 54.75,
+     "word": "it"
+    },
+    {
+     "start": 54.75,
+     "end": 54.87,
+     "word": "like"
+    },
+    {
+     "start": 54.87,
+     "end": 54.97,
+     "word": "a"
+    },
+    {
+     "start": 54.97,
+     "end": 55.19,
+     "word": "tree"
+    },
+    {
+     "start": 55.19,
+     "end": 55.39,
+     "word": "house"
+    },
+    {
+     "start": 55.39,
+     "end": 55.57,
+     "word": "or"
+    },
+    {
+     "start": 55.57,
+     "end": 55.73,
+     "word": "a"
+    },
+    {
+     "start": 55.73,
+     "end": 56.01,
+     "word": "tower"
+    },
+    {
+     "start": 56.01,
+     "end": 56.27,
+     "word": "or"
+    },
+    {
+     "start": 56.27,
+     "end": 56.37,
+     "word": "a"
+    },
+    {
+     "start": 56.37,
+     "end": 56.63,
+     "word": "castle"
+    },
+    {
+     "start": 56.63,
+     "end": 56.85,
+     "word": "or"
+    },
+    {
+     "start": 56.85,
+     "end": 57.17,
+     "word": "something."
+    },
+    {
+     "start": 57.49,
+     "end": 57.53,
+     "word": "I"
+    },
+    {
+     "start": 57.53,
+     "end": 57.99,
+     "word": "build"
+    },
+    {
+     "start": 57.99,
+     "end": 58.43,
+     "word": "build"
+    },
+    {
+     "start": 58.43,
+     "end": 58.79,
+     "word": "build"
+    },
+    {
+     "start": 58.79,
+     "end": 58.97,
+     "word": "the"
+    },
+    {
+     "start": 58.97,
+     "end": 59.25,
+     "word": "castle"
+    },
+    {
+     "start": 59.25,
+     "end": 59.65,
+     "word": "quickly"
+    }
+   ],
+   "facecam": {
+    "x": 0.0,
+    "y": 0.38,
+    "w": 0.29,
+    "h": 0.29
+   },
+   "cropX": 0.5,
+   "say": "",
+   "vocalsOnly": true,
+   "subscribe": true
   }
  ]
 }
